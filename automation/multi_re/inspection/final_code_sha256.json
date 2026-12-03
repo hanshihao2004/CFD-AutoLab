@@ -1,0 +1,33 @@
+{
+  "recorded_at": 1795251680.9162831,
+  "scope": "Final delivered source snapshot; earlier development_code_sha256.json is a historical development record.",
+  "files": {
+    "automation/multi_re/audit_figures.py": "baa0f960b2894bf1a924f8bb0125f1f8d04a85d9a43a422bba9a35536a22a4ee",
+    "automation/multi_re/audit_multi_re.py": "baa0f960b2894bf1a924f8bb0125f1f8d04a85d9a43a422bba9a35536a22a4ee",
+    "automation/multi_re/audit_phase2_completion.py": "0d9cb8d66c8d7b58deee21450ef70c8bdc26093d079191dfd282eae82f2f0a4f",
+    "automation/multi_re/coordinate_full_phase2.py": "6e0029ba4cc4c6f066d7cc75993d9d32712964b2855bfb532d9876050a243434",
+    "automation/multi_re/coordinate_pilot_phase2.py": "cdd3e465f816ed756fc017eb4d6eb49b7f14521e9572ef156857b37716343513",
+    "automation/multi_re/correct_phase2_cfd_report.py": "4824f7648176574183ed751b3968e8282f7d6f3410d79961ba3c1fb79b38f1cd",
+    "automation/multi_re/package_phase2.py": "639a4f901a6d4ec030e4d123ee5c0457a77074a654f1168811bfdf8e616f6152",
+    "automation/multi_re/package_pilot_phase2.py": "2dec23c6bec1aa211aec6fd13d42c7390a4764c9cb667f96b4fc124f43783276",
+    "automation/multi_re/record_full_review.py": "079c70cf8848748a372f7e58ddf866b353f17606e1b0d56b668c9c919c9c2e5a",
+    "automation/multi_re/record_pilot_review.py": "71f5feeb7e201fe45aacccf8482e35951791e6631d756e74f78768accde41f1b",
+    "automation/multi_re/report_multi_re.py": "e04c4bdb10f6f2938198254abc382ef6abf7805c86e483746d10fb9b2dfd3835",
+    "automation/multi_re/verify_model_scalers.py": "f1d318923a5a9b17eec99fa9d2053a58d94698d95d69792fb7a785ecd1834358",
+    "scripts/benchmark_multi_re.py": "635579643edc8da0125be6f52ac34c884d743c925cd0c0c113ced05d3bf33891",
+    "scripts/evaluate_multi_re.py": "67745eb1a7950ea574c626066e3e96e1f300867559610076561db45775b573ed",
+    "scripts/multi_re/audit_figure_collisions.py": "841ede7dcaefa3ab11576b5ba52375d1678a71f77d39f553d5464e81b0699283",
+    "scripts/multi_re/audit_panel_alignment.py": "43958e6b49d897f326ff64e73cbed0bf057e17c06533b5b57d3dededf8111e76",
+    "scripts/multi_re/audit_pdf_text.py": "11b8f3ec50bc13e2bd8561eeb7cd204307f4ce5a70ac57fa24c809ce1b9c252c",
+    "scripts/multi_re/benchmark.py": "387e3af4a91e0e23c14e589e635f9b8acc6078167a93de8538337315def9a1fc",
+    "scripts/multi_re/common.py": "ea763632ea25fb574c41a5d24ee9cd007571f381b45f7e7d8df6d7e0120752c3",
+    "scripts/multi_re/evaluate.py": "0865a5d4b83e8ded20f7a745f17795cc2a5a7ccd4985e4a8b2a9388f32a25de8",
+    "scripts/multi_re/plot.py": "66b29766655b0ee4538ef715880165c5e1ab7b21777d8e80c06c5dda49b718e5",
+    "scripts/multi_re/prepare.py": "e084a0b3340519a59eda152363a586ba591552a0da621b4d3345fd555f781258",
+    "scripts/multi_re/train.py": "cd82aeef441bba5aeb79c1ead576d210c03fe0b99194e9e1250fd54300b2a11e",
+    "scripts/multi_re/validate_figure.py": "c548e180d31fc1557cbfcd452ab78c7a969273a80b311068aa80acfe86ecfd90",
+    "scripts/plot_multi_re.py": "5adaeab89b112a03069ad8a60c0ac0b3ae191c98f6a0ba00f1633dde74431cc8",
+    "scripts/prepare_multi_re.py": "c226909c6c792d1d8ad0857565f4caff81e19414655123e967d78ed182ade49b",
+    "scripts/train_multi_re.py": "c94c3e9896b9e65bda926c40076fbe3897bbcf179c99224952ab03ebb81c8547"
+  }
+}

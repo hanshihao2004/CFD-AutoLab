@@ -1,0 +1,7 @@
+{
+  "fig02": "Both difference maps reviewed at physical size; common monotone colour transform, boundary maxima retained and smaller interior variations visible; no clipped text.",
+  "fig03": "All four bar heights checked against archived CSV; no fitted convergence order; labels clear.",
+  "fig08": "Three signed contour panels and both centre-marker types reviewed; same levels across Re, candidates kept tentative.",
+  "uncertainty": "No error bars: one deterministic solution per setting.",
+  "source_hashes_verified": true
+}

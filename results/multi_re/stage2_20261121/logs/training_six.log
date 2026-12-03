@@ -1,0 +1,94 @@
+full_six epoch=1 train=0.816434 best_val=0.51651@1
+full_six epoch=25 train=0.0437462 best_val=0.0222198@25
+full_six epoch=50 train=0.0340773 best_val=0.0134898@45
+full_six epoch=75 train=0.0230921 best_val=0.0122629@75
+full_six epoch=100 train=0.0220451 best_val=0.00882974@80
+full_six epoch=125 train=0.0226266 best_val=0.00792628@110
+full_six epoch=150 train=0.0135917 best_val=0.00792628@110
+full_six epoch=175 train=0.0144474 best_val=0.00606218@170
+full_six epoch=200 train=0.0254107 best_val=0.00568637@180
+full_six epoch=225 train=0.0148785 best_val=0.00568637@180
+full_six epoch=250 train=0.0187776 best_val=0.00568637@180
+full_six epoch=275 train=0.0140537 best_val=0.00452198@265
+full_six epoch=300 train=0.00769001 best_val=0.0044797@300
+full_six epoch=325 train=0.0132679 best_val=0.0044797@300
+full_six epoch=350 train=0.0086112 best_val=0.0044797@300
+full_six epoch=375 train=0.00834303 best_val=0.0044797@300
+full_six epoch=400 train=0.0188864 best_val=0.0044797@300
+full_six epoch=425 train=0.00783221 best_val=0.0044797@300
+full_six epoch=450 train=0.0152292 best_val=0.0044797@300
+full_six epoch=475 train=0.0141758 best_val=0.0044797@300
+full_six epoch=500 train=0.0229622 best_val=0.00371839@485
+full_six epoch=525 train=0.0120426 best_val=0.00371839@485
+full_six epoch=550 train=0.0066589 best_val=0.00249016@550
+full_six epoch=575 train=0.0156269 best_val=0.00249016@550
+full_six epoch=600 train=0.0247579 best_val=0.00249016@550
+full_six epoch=625 train=0.0192539 best_val=0.00249016@550
+full_six epoch=650 train=0.0147169 best_val=0.00237887@640
+full_six epoch=675 train=0.00343367 best_val=0.00224765@675
+full_six epoch=700 train=0.0147293 best_val=0.00224765@675
+full_six epoch=725 train=0.0042363 best_val=0.00120703@705
+full_six epoch=750 train=0.0150323 best_val=0.00120703@705
+full_six epoch=775 train=0.0153594 best_val=0.00120703@705
+full_six epoch=800 train=0.00438526 best_val=0.00120703@705
+full_six epoch=825 train=0.00498156 best_val=0.00120703@705
+full_six epoch=850 train=0.00745327 best_val=0.00120703@705
+full_six epoch=875 train=0.0142762 best_val=0.00120703@705
+full_six epoch=900 train=0.00366118 best_val=0.00120703@705
+full_six epoch=925 train=0.0024803 best_val=0.00120703@705
+full_six epoch=950 train=0.00192044 best_val=0.00120703@705
+full_six epoch=975 train=0.00262952 best_val=0.000870541@970
+full_six epoch=1000 train=0.00254706 best_val=0.000870541@970
+full_six epoch=1025 train=0.00488738 best_val=0.000870541@970
+full_six epoch=1050 train=0.000928355 best_val=0.000832411@1050
+full_six epoch=1075 train=0.00823286 best_val=0.000832411@1050
+full_six epoch=1100 train=0.000752107 best_val=0.000832411@1050
+full_six epoch=1125 train=0.000788142 best_val=0.000752878@1115
+full_six epoch=1150 train=0.000373884 best_val=0.000752878@1115
+full_six epoch=1175 train=0.000631158 best_val=0.000752878@1115
+full_six epoch=1200 train=0.000937473 best_val=0.000728507@1180
+full_six epoch=1225 train=0.000200434 best_val=0.000728507@1180
+full_six epoch=1250 train=0.000175598 best_val=0.000728507@1180
+full_six epoch=1275 train=0.000162101 best_val=0.000728507@1180
+full_six epoch=1300 train=0.00015746 best_val=0.000728507@1180
+full_six epoch=1325 train=0.000146009 best_val=0.000728507@1180
+full_six epoch=1350 train=0.000139568 best_val=0.000728507@1180
+full_six epoch=1375 train=0.000147038 best_val=0.000710036@1360
+full_six epoch=1400 train=0.000133039 best_val=0.000710036@1360
+full_six epoch=1425 train=0.000125079 best_val=0.000710036@1360
+full_six epoch=1450 train=0.000122661 best_val=0.000710036@1360
+full_six epoch=1475 train=0.000131574 best_val=0.000710036@1360
+full_six epoch=1500 train=0.000113721 best_val=0.000710036@1360
+full_six epoch=1525 train=0.000125932 best_val=0.000710036@1360
+full_six epoch=1550 train=0.000109775 best_val=0.000710036@1360
+full_six epoch=1575 train=0.000105903 best_val=0.000710036@1360
+full_six epoch=1600 train=0.000104762 best_val=0.000710036@1360
+full_six epoch=1625 train=0.000102745 best_val=0.000710036@1360
+full_six epoch=1650 train=0.00010202 best_val=0.000710036@1360
+{
+  "state": "selected",
+  "run": "full_six",
+  "config_sha256": "0f8b683e7f7e1e8a0ecc2be4857bdf83bb6c9c4082c37542f0fd7512fe06dd5e",
+  "model_sha256": "b4546f39f2c46ac53b17a9628504e475e55ff4c0b5e4bb8839b5910e16c80d07",
+  "train_Re": [
+    100,
+    200,
+    400,
+    600,
+    800,
+    1000
+  ],
+  "validation_Re": [
+    300
+  ],
+  "best_epoch": 1360,
+  "best_validation_loss": 0.0007100359071046114,
+  "epochs_finished": 1660,
+  "device": "AMD Radeon(TM) 880M Graphics",
+  "hip": "7.2.53211-e1a6bc5663",
+  "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+  "seed": 20261121,
+  "elapsed_seconds": 204.6677861213684,
+  "peak_gpu_allocated": 130863104,
+  "selected_without_benchmark": true
+}

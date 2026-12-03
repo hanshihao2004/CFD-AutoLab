@@ -1,0 +1,20 @@
+{
+  "state": "completed_and_manually_reviewed",
+  "started_at": 1795234848.5141706,
+  "full_CFD_pid": 662,
+  "training_two_pid": 663,
+  "training_four_pid": 11550,
+  "training_six_pid": 11668,
+  "full_scalers_pid": 12014,
+  "full_CFD_report_pid": 25049,
+  "full_benchmark_pid": 25050,
+  "full_evaluation_audit_pid": 25064,
+  "full_plot_pid": 25066,
+  "full_figure_QA_pid": 25123,
+  "previous_errors": [
+    "full_figure_QA exited 1"
+  ],
+  "finished_at": 1795251623.469934,
+  "figure_QA_resolved": true,
+  "independent_evaluation_passed": true
+}

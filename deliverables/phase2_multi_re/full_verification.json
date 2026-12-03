@@ -1,0 +1,175 @@
+{
+  "phase": "full",
+  "passed": true,
+  "cases": [
+    {
+      "model": "full_two",
+      "Re": 100,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_two",
+      "Re": 500,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_two",
+      "Re": 700,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_two",
+      "Re": 1200,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_four",
+      "Re": 100,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_four",
+      "Re": 500,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_four",
+      "Re": 700,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_four",
+      "Re": 1200,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_six",
+      "Re": 100,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_six",
+      "Re": 500,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_six",
+      "Re": 700,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "full_six",
+      "Re": 1200,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "legacy_Re100",
+      "Re": 100,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "legacy_Re100",
+      "Re": 500,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "legacy_Re100",
+      "Re": 700,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    },
+    {
+      "model": "legacy_Re100",
+      "Re": 1200,
+      "samples": 10000,
+      "metric_recomputation": true,
+      "velocity_vector_metrics": true,
+      "pressure_gauge": true,
+      "derivative_points": 9216,
+      "independent_central_differences": true
+    }
+  ],
+  "benchmark_lock_verified": true,
+  "model_selection_independent": true,
+  "source_tables_sha256": {
+    "comparison/full_metrics.csv": "836847b626e3a7d4059836332ad8329aa95b7dc93194460e8b7eb6f29edac39f",
+    "comparison/full_continuity.csv": "4a720dcd17f4003275da62559807c49278d10c63e8d4a75c6176f36fc067a738",
+    "comparison/full_group_summary.csv": "566f049bdbb565d6376a8153f238ede23f0deed7fcdbf302cce1764111ecb3ec",
+    "interpolation/full_metrics.csv": "e6213801013b378a8976485f234e8523c18ba25418647d5982a46ccdc99074f5",
+    "extrapolation/full_metrics.csv": "1787a9889f6640a561922a022dc21bf20d7b475e9cbc6eb7840a0afacb3b44a2"
+  }
+}

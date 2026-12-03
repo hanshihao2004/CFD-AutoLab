@@ -1,0 +1,110 @@
+[
+  {
+    "audit": "source",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re500.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re500.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re700.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re700.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re1200.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re1200.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "absolute_errors.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "absolute_errors.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "centreline_comparison.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "centreline_comparison.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re500.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re500.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re700.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re700.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re1200.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re1200.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "continuity_residuals.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "continuity_residuals.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "training_validation_loss.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "training_validation_loss.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "interpolation_extrapolation_errors.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "interpolation_extrapolation_errors.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "training_condition_count.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "training_condition_count.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "Re100_single_multi_comparison.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "Re100_single_multi_comparison.collision",
+    "exit_code": 0
+  }
+]

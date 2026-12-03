@@ -1,0 +1,36 @@
+full_two epoch=1 train=0.956415 best_val=0.755429@1
+full_two epoch=25 train=0.112322 best_val=0.161924@15
+full_two epoch=50 train=0.0716753 best_val=0.161924@15
+full_two epoch=75 train=0.0482365 best_val=0.161924@15
+full_two epoch=100 train=0.0469365 best_val=0.161924@15
+full_two epoch=125 train=0.037901 best_val=0.161924@15
+full_two epoch=150 train=0.0310465 best_val=0.161924@15
+full_two epoch=175 train=0.0309993 best_val=0.161924@15
+full_two epoch=200 train=0.022873 best_val=0.161924@15
+full_two epoch=225 train=0.0277359 best_val=0.161924@15
+full_two epoch=250 train=0.0309236 best_val=0.161924@15
+full_two epoch=275 train=0.0176711 best_val=0.161924@15
+full_two epoch=300 train=0.0204791 best_val=0.161924@15
+{
+  "state": "selected",
+  "run": "full_two",
+  "config_sha256": "e06b7486df35b9236afec9941797059118eef4c6f5731241c830878b0667bcf0",
+  "model_sha256": "ac70215b1c053bf1f971d74c66580679e5e8f2605df3653c1caa005810dcd695",
+  "train_Re": [
+    100,
+    1000
+  ],
+  "validation_Re": [
+    300
+  ],
+  "best_epoch": 15,
+  "best_validation_loss": 0.16192376613616943,
+  "epochs_finished": 315,
+  "device": "AMD Radeon(TM) 880M Graphics",
+  "hip": "7.2.53211-e1a6bc5663",
+  "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+  "seed": 20261121,
+  "elapsed_seconds": 12.678807735443115,
+  "peak_gpu_allocated": 129582592,
+  "selected_without_benchmark": true
+}

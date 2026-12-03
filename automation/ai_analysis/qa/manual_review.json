@@ -1,0 +1,262 @@
+[
+  {
+    "figure": "fig11_existing_DNN_loss",
+    "panel": "a",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig12_existing_DNN_direct_transfer",
+    "panel": "a",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig12_existing_DNN_direct_transfer",
+    "panel": "b",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig12_existing_DNN_direct_transfer",
+    "panel": "c",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig12_existing_DNN_direct_transfer",
+    "panel": "d",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig12_existing_DNN_direct_transfer",
+    "panel": "e",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig12_existing_DNN_direct_transfer",
+    "panel": "f",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "a",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "b",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "c",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "d",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "e",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "f",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "g",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "h",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig13_existing_DNN_absolute_errors",
+    "panel": "i",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig14_existing_DNN_Ghia_comparison",
+    "panel": "a",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig14_existing_DNN_Ghia_comparison",
+    "panel": "b",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig14_existing_DNN_Ghia_comparison",
+    "panel": "c",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig14_existing_DNN_Ghia_comparison",
+    "panel": "d",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig14_existing_DNN_Ghia_comparison",
+    "panel": "e",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig14_existing_DNN_Ghia_comparison",
+    "panel": "f",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig15_existing_DNN_physics_residuals",
+    "panel": "a",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig15_existing_DNN_physics_residuals",
+    "panel": "b",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig15_existing_DNN_physics_residuals",
+    "panel": "c",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  },
+  {
+    "figure": "fig15_existing_DNN_physics_residuals",
+    "panel": "d",
+    "visual_review": "passed",
+    "alignment": "passed 1.5 pt gate",
+    "glyph_floor": "passed final PDF 5 pt floor",
+    "collision": "passed final PDF audit",
+    "uncertainty": "none; one fixed deterministic model, not independent repeats",
+    "claim_scope": "existing Re100-only model; direct transfer rather than a conditional multi-Re surrogate"
+  }
+]

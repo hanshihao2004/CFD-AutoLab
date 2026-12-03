@@ -1,0 +1,38 @@
+{
+  "backend": "Python matplotlib",
+  "width_mm": 182.88,
+  "font_pt": 8,
+  "minimum_glyph_pt": 5,
+  "raster_dpi": 600,
+  "model": "Preserved Re100-only two-input DNN, no retraining, no Re input, direct-transfer evaluation rather than a conditional surrogate",
+  "fig11": {
+    "question": "How did the original standardised training and validation MSE evolve?",
+    "data": "All recorded epochs, logarithmic y-axis, no smoothing",
+    "archetype": "quantitative grid"
+  },
+  "fig12": {
+    "question": "Does the preserved model directly transfer to other Re?",
+    "panels": "CFD versus fixed DNN speed, two rows across three Re",
+    "data": "All 170000 finest-grid cell centres, no sampling",
+    "archetype": "quantitative grid"
+  },
+  "fig13": {
+    "question": "Where are direct-transfer u,v,p errors?",
+    "panels": "Three components by three Re",
+    "data": "Pressure gauge aligned by mean; shared symlog per row, no clipping",
+    "archetype": "quantitative grid"
+  },
+  "fig14": {
+    "question": "How do the fixed model centreline functions compare with CFD and Ghia at different Re?",
+    "panels": "u(y),v(x) by three Re",
+    "data": "Raw network boundary predictions, suspect Ghia point displayed/excluded from metric",
+    "archetype": "quantitative grid"
+  },
+  "fig15": {
+    "question": "Do sampled network fields satisfy steady continuity/momentum under a common FD diagnostic?",
+    "panels": "Continuity and momentum, CFD versus DNN at Re100",
+    "data": "50x50 matched grid, two-cell halo excluded, manufactured rotation check; not native solver residuals",
+    "archetype": "quantitative grid"
+  },
+  "limitations": "Single deterministic model, no independent seeds or confidence intervals; Re100 uses a refined reference different from original 50x50 training data."
+}

@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.part[0-9][0-9][0-9]
+*.tar.gz

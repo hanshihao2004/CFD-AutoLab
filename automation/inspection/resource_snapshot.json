@@ -1,0 +1,15 @@
+{
+  "note": "One live snapshot, not a peak-memory measurement.",
+  "active_icoFoam_processes": [
+    {
+      "pid": 84692,
+      "case": "runs/expanded_gamg/Re1000_N200",
+      "affinity": [
+        0
+      ],
+      "threads": 1,
+      "resident_memory": "70884 kB",
+      "address_limit": "Max address space         4294967296           4294967296           bytes     "
+    }
+  ]
+}

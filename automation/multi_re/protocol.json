@@ -1,0 +1,112 @@
+{
+  "protocol_version": 1,
+  "frozen_at_unix": 1795232328.1437259,
+  "U": 1.0,
+  "L": 1.0,
+  "source_cases": {
+    "100": "automation/runs/expanded_gamg/Re100_N200",
+    "400": "automation/runs/expanded_gamg/Re400_N200",
+    "1000": "automation/runs/expanded_gamg/Re1000_N300",
+    "200": "automation/runs/multi_re_pilot_v1/Re200_N200",
+    "300": "automation/runs/multi_re_pilot_v1/Re300_N200",
+    "500": "automation/runs/multi_re_pilot_v1/Re500_N200",
+    "600": "automation/runs/multi_re_extended_v1/Re600_N300",
+    "800": "automation/runs/multi_re_extended_v1/Re800_N300",
+    "700": "automation/runs/multi_re_extended_v1/Re700_N300",
+    "1200": "automation/runs/multi_re_extended_v1/Re1200_N300"
+  },
+  "split": {
+    "train": [
+      100,
+      200,
+      400,
+      600,
+      800,
+      1000
+    ],
+    "validation": [
+      300
+    ],
+    "interpolation": [
+      500,
+      700
+    ],
+    "extrapolation": [
+      1200
+    ]
+  },
+  "pilot": {
+    "train": [
+      100,
+      200,
+      400
+    ],
+    "validation": [
+      300
+    ],
+    "benchmark": [
+      500
+    ],
+    "benchmark_kind": "extrapolation for pilot only"
+  },
+  "ablations": {
+    "two": [
+      100,
+      1000
+    ],
+    "four": [
+      100,
+      400,
+      800,
+      1000
+    ],
+    "six": [
+      100,
+      200,
+      400,
+      600,
+      800,
+      1000
+    ]
+  },
+  "sampling": {
+    "grid": 100,
+    "method": "Common uniform cell-centred 100x100 coordinates; bilinear interpolation, no extrapolation; equal 10000 samples per Re; no random spatial train/test split."
+  },
+  "pressure": "Subtract each CFD native uniform-grid spatial mean before interpolation; prediction gauge aligned on evaluation grid; also report raw gauge bias. No CFD output statistics passed to model inference.",
+  "normalization": "Fit x/log10Re and u/v/zero-mean-p means/stds on selected TRAIN Reynolds only. Validation never contributes statistics. Benchmark references inaccessible to train function.",
+  "model": {
+    "hidden": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "activation": "ReLU",
+    "inputs": [
+      "x/L",
+      "y/L",
+      "log10Re"
+    ],
+    "outputs": [
+      "u/U",
+      "v/U",
+      "p_zero_mean/U2"
+    ]
+  },
+  "optimization": {
+    "seed": 20261121,
+    "epochs": 1800,
+    "batch_size": 4096,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "patience": 300,
+    "validation_every": 5,
+    "weight_decay": 0.0,
+    "cpu_threads": 2
+  },
+  "selection": "One predeclared architecture/optimizer; best epoch by Re300 standardised MSE only. Train-count ablations share this frozen protocol. Pilot benchmark not used to tune final choices.",
+  "benchmark_lock": "Final 500/700/1200 references and errors read only after all final models selected and SHA256 sealed. No retraining based on benchmark.",
+  "residual": "Common 100x100 FD for u_x+v_y, two-cell halo, same operator for CFD and predictions; derivative diagnostic not solver residual; signed FD vorticity also compared.",
+  "resources": "One icoFoam process at a time, one CPU, 4GiB cap. Torch one GPU process; 2 CPU threads; GPU batch4096; no change to original environment."
+}

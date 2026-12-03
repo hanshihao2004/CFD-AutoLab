@@ -1,0 +1,4 @@
+pilot pilot_three Re=100: velocity L2=0.0192
+pilot legacy_Re100 Re=100: velocity L2=0.05294
+pilot pilot_three Re=500: velocity L2=0.09512
+pilot legacy_Re100 Re=500: velocity L2=0.4575

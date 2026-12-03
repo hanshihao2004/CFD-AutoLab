@@ -1,0 +1,10 @@
+test_bilinear_linear_exact_and_no_extrapolation (test_data_integrity.DataIntegrityTests) ... ok
+test_condition_leakage_guards (test_data_integrity.DataIntegrityTests) ... ok
+test_matched_derivatives_and_rotation_sign (test_data_integrity.DataIntegrityTests) ... ok
+test_metrics_gauge_and_r2 (test_data_integrity.DataIntegrityTests) ... ok
+test_reuse_re100_preserves_source_and_balance (test_data_integrity.DataIntegrityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.510s
+
+OK

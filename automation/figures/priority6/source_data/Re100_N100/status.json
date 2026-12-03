@@ -1,0 +1,114 @@
+{
+  "state": "completed",
+  "Re": 100,
+  "mesh": 100,
+  "config_sha256": "0fd555cec8b5ba4488fae7f310149780a634344ccd4d2fb2c1c078b68d1fe048",
+  "nu": 0.01,
+  "steady": true,
+  "consecutive": 3,
+  "history": [
+    {
+      "time": 1.0,
+      "relative_rate": 1.0
+    },
+    {
+      "time": 2.0,
+      "relative_rate": 0.18743365564720912
+    },
+    {
+      "time": 3.0,
+      "relative_rate": 0.0925691585962848
+    },
+    {
+      "time": 4.0,
+      "relative_rate": 0.05216121169695804
+    },
+    {
+      "time": 5.0,
+      "relative_rate": 0.030471766865521565
+    },
+    {
+      "time": 6.0,
+      "relative_rate": 0.017875882774199596
+    },
+    {
+      "time": 7.0,
+      "relative_rate": 0.01046212672708019
+    },
+    {
+      "time": 8.0,
+      "relative_rate": 0.006108646809731973
+    },
+    {
+      "time": 9.0,
+      "relative_rate": 0.0035613716428071853
+    },
+    {
+      "time": 10.0,
+      "relative_rate": 0.002074574462894759
+    },
+    {
+      "time": 11.0,
+      "relative_rate": 0.0012079156386516573
+    },
+    {
+      "time": 12.0,
+      "relative_rate": 0.0007032505056243176
+    },
+    {
+      "time": 13.0,
+      "relative_rate": 0.0004094028086582893
+    },
+    {
+      "time": 14.0,
+      "relative_rate": 0.00023832997788494824
+    },
+    {
+      "time": 15.0,
+      "relative_rate": 0.00013869144772529394
+    },
+    {
+      "time": 16.0,
+      "relative_rate": 8.071325243828237e-05
+    },
+    {
+      "time": 17.0,
+      "relative_rate": 4.7016067776408995e-05
+    },
+    {
+      "time": 18.0,
+      "relative_rate": 2.7387162972316937e-05
+    },
+    {
+      "time": 19.0,
+      "relative_rate": 1.5953212068896363e-05
+    },
+    {
+      "time": 20.0,
+      "relative_rate": 9.215782426987616e-06
+    },
+    {
+      "time": 21.0,
+      "relative_rate": 5.384828902225199e-06
+    },
+    {
+      "time": 22.0,
+      "relative_rate": 3.161672274058589e-06
+    }
+  ],
+  "max_courant": 0.193902926587,
+  "elapsed_seconds": 219.8960735619985,
+  "final_time": 22.0,
+  "previous_errors": [
+    "OpenFOAM failure: /home/han123/CFD_AI/automation/runs/trial_Re100/Re100_N100/logs/1795071173033834413_blockMesh.log"
+  ],
+  "reused_from": "runs/expanded/Re100_N100",
+  "reuse_reason": "Same geometry, physical parameters, time step and steady criteria; pressure algorithm changes only on unfinished cases, at identical final tolerance 1e-9.",
+  "numerics_history": [
+    {
+      "until_time": 22.0,
+      "pressure_solver": "PCG",
+      "tolerance": 1e-09
+    }
+  ]
+}

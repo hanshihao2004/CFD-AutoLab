@@ -1,0 +1,14 @@
+{
+  "full_field_cells_used": 170000,
+  "no_retraining": true,
+  "no_Re_input": true,
+  "source_hashes_verified": true,
+  "pressure_comparison": "Each pressure field has its own spatial mean removed; pressure gradients unaffected.",
+  "residual_grid": 50,
+  "residual_included": 2116,
+  "residual_total": 2500,
+  "residual_exclusion": "Two-cell halo for common finite-difference stencil, not an accuracy-based exclusion",
+  "residuals": "Steady nondimensional Navier-Stokes, central first derivatives and three-point Laplacian; interpolation and finite-difference error remain. These are not native OpenFOAM algebraic residuals.",
+  "manufactured_rotation_check": true,
+  "uncertainty": "No error bars, single preserved deterministic model and simulation per configuration"
+}

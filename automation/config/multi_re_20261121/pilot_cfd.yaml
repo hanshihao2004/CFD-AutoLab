@@ -1,0 +1,35 @@
+study: multi_re_pilot_v1
+fluid:
+  U: 1.0
+  L: 1.0
+  thickness: 0.1
+experiments:
+- Re: 200
+  meshes:
+  - 100
+  - 200
+- Re: 300
+  meshes:
+  - 100
+  - 200
+- Re: 500
+  meshes:
+  - 100
+  - 200
+solver:
+  pressure_solver: GAMG
+  max_time: 100
+  checkpoint_interval: 1
+  delta_t_max: 0.002
+  target_co: 0.3
+  abort_co: 0.8
+steady:
+  min_time: 10
+  relative_rate: 1.0e-05
+  consecutive: 3
+resources:
+  threads: 1
+  memory_mb: 4096
+  wall_seconds: 14400
+  max_cells: 90000
+  min_free_gb: 5

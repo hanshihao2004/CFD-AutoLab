@@ -1,0 +1,412 @@
+{
+  "requirements": [
+    {
+      "requirement": "priority6 sources traceable",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/source_data/manifest.json"
+    },
+    {
+      "requirement": "priority6 final source and PDF QA",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/qa/audit_summary.json"
+    },
+    {
+      "requirement": "cfd_supplement sources traceable",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/cfd_supplement/source_data/manifest.json"
+    },
+    {
+      "requirement": "cfd_supplement final source and PDF QA",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/cfd_supplement/qa/audit_summary.json"
+    },
+    {
+      "requirement": "timestep sources traceable",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/timestep/source_data/manifest.json"
+    },
+    {
+      "requirement": "timestep final source and PDF QA",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/timestep/qa/audit_summary.json"
+    },
+    {
+      "requirement": "ai_analysis sources traceable",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/provenance.json"
+    },
+    {
+      "requirement": "ai_analysis final source and PDF QA",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/qa/audit_summary.json"
+    },
+    {
+      "requirement": "Figure 1: fig01_Re100_grid_centerlines, 2 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/fig01_Re100_grid_centerlines.pdf"
+    },
+    {
+      "requirement": "Figure 2: fig02_Re100_velocity_differences, 2 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/cfd_supplement/fig02_Re100_velocity_differences.pdf"
+    },
+    {
+      "requirement": "Figure 3: fig03_grid_difference_summary, 1 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/cfd_supplement/fig03_grid_difference_summary.pdf"
+    },
+    {
+      "requirement": "Figure 4: fig04_ghia_centerlines, 6 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/fig04_ghia_centerlines.pdf"
+    },
+    {
+      "requirement": "Figure 5: fig05_speed_fields, 3 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/fig05_speed_fields.pdf"
+    },
+    {
+      "requirement": "Figure 6: fig06_streamlines, 3 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/fig06_streamlines.pdf"
+    },
+    {
+      "requirement": "Figure 7: fig07_signed_vorticity, 3 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/fig07_signed_vorticity.pdf"
+    },
+    {
+      "requirement": "Figure 8: fig08_streamfunction_contours, 3 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/cfd_supplement/fig08_streamfunction_contours.pdf"
+    },
+    {
+      "requirement": "Figure 9: fig09_primary_vortex, 2 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/fig09_primary_vortex.pdf"
+    },
+    {
+      "requirement": "Figure 10: fig10_timestep_centrelines, 4 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/timestep/fig10_timestep_centrelines.pdf"
+    },
+    {
+      "requirement": "Figure 11: fig11_existing_DNN_loss, 1 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/fig11_existing_DNN_loss.pdf"
+    },
+    {
+      "requirement": "Figure 12: fig12_existing_DNN_direct_transfer, 6 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/fig12_existing_DNN_direct_transfer.pdf"
+    },
+    {
+      "requirement": "Figure 13: fig13_existing_DNN_absolute_errors, 9 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/fig13_existing_DNN_absolute_errors.pdf"
+    },
+    {
+      "requirement": "Figure 14: fig14_existing_DNN_Ghia_comparison, 6 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/fig14_existing_DNN_Ghia_comparison.pdf"
+    },
+    {
+      "requirement": "Figure 15: fig15_existing_DNN_physics_residuals, 4 panels and four formats",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/fig15_existing_DNN_physics_residuals.pdf"
+    },
+    {
+      "requirement": "All four requested grid pairs present",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/expanded_gamg/analysis/mesh_comparison.csv"
+    },
+    {
+      "requirement": "Grid pair Re100 50 to 100 metric recomputed",
+      "passed": true,
+      "evidence": {
+        "csv_value": "0.019755861898847496",
+        "recomputed": 0.019755861898847496
+      }
+    },
+    {
+      "requirement": "Grid pair Re100 100 to 200 metric recomputed",
+      "passed": true,
+      "evidence": {
+        "csv_value": "0.009608468918825082",
+        "recomputed": 0.009608468918825082
+      }
+    },
+    {
+      "requirement": "Grid pair Re400 100 to 200 metric recomputed",
+      "passed": true,
+      "evidence": {
+        "csv_value": "0.011525286617201699",
+        "recomputed": 0.0115252866172017
+      }
+    },
+    {
+      "requirement": "Grid pair Re1000 200 to 300 metric recomputed",
+      "passed": true,
+      "evidence": {
+        "csv_value": "0.004627116074849384",
+        "recomputed": 0.004627116074849386
+      }
+    },
+    {
+      "requirement": "Ghia 100 u(y)",
+      "passed": true,
+      "evidence": {
+        "relative_l2": 0.005055012194464386,
+        "included": 17
+      }
+    },
+    {
+      "requirement": "Ghia 100 v(x)",
+      "passed": true,
+      "evidence": {
+        "relative_l2": 0.03554413620495566,
+        "included": 17
+      }
+    },
+    {
+      "requirement": "Ghia 400 u(y)",
+      "passed": true,
+      "evidence": {
+        "relative_l2": 0.0023318117212024554,
+        "included": 17
+      }
+    },
+    {
+      "requirement": "Ghia 400 v(x)",
+      "passed": true,
+      "evidence": {
+        "relative_l2": 0.01111404816342768,
+        "included": 16
+      }
+    },
+    {
+      "requirement": "Ghia 1000 u(y)",
+      "passed": true,
+      "evidence": {
+        "relative_l2": 0.0070884204990576466,
+        "included": 17
+      }
+    },
+    {
+      "requirement": "Ghia 1000 v(x)",
+      "passed": true,
+      "evidence": {
+        "relative_l2": 0.027720748806446968,
+        "included": 17
+      }
+    },
+    {
+      "requirement": "Six Ghia components",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/priority6/ghia_error_statistics.csv"
+    },
+    {
+      "requirement": "Preserved model, no Re input, no retraining",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/provenance.json"
+    },
+    {
+      "requirement": "All original training epochs used",
+      "passed": true,
+      "evidence": {
+        "epochs": 385
+      }
+    },
+    {
+      "requirement": "All Re100 CFD cell centres included in direct transfer",
+      "passed": true,
+      "evidence": {
+        "cells": 40000,
+        "velocity_relative_l2": 0.0567090740986359
+      }
+    },
+    {
+      "requirement": "All Re400 CFD cell centres included in direct transfer",
+      "passed": true,
+      "evidence": {
+        "cells": 40000,
+        "velocity_relative_l2": 0.40629928126606835
+      }
+    },
+    {
+      "requirement": "All Re1000 CFD cell centres included in direct transfer",
+      "passed": true,
+      "evidence": {
+        "cells": 90000,
+        "velocity_relative_l2": 0.5797899849231359
+      }
+    },
+    {
+      "requirement": "All 170000 transfer cells",
+      "passed": true,
+      "evidence": 170000
+    },
+    {
+      "requirement": "Continuity and both steady momentum residuals on matched stencil",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/ai_analysis/qa/data_protocol.json"
+    },
+    {
+      "requirement": "Original u/v/p model figures retained",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results"
+    },
+    {
+      "requirement": "timestep_Re100_N200_d1 steady complete at common final time",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re100_N200_d1/Re100_N200/status.json"
+    },
+    {
+      "requirement": "timestep_Re100_N200_d1 initial fields match recorded hashes",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re100_N200_d1/Re100_N200/0"
+    },
+    {
+      "requirement": "timestep_Re100_N200_d2 steady complete at common final time",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re100_N200_d2/Re100_N200/status.json"
+    },
+    {
+      "requirement": "timestep_Re100_N200_d2 initial fields match recorded hashes",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re100_N200_d2/Re100_N200/0"
+    },
+    {
+      "requirement": "timestep_Re100_N200_d4 steady complete at common final time",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re100_N200_d4/Re100_N200/status.json"
+    },
+    {
+      "requirement": "timestep_Re100_N200_d4 initial fields match recorded hashes",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re100_N200_d4/Re100_N200/0"
+    },
+    {
+      "requirement": "Re100 identical initial fields for all three dt factors",
+      "passed": true,
+      "evidence": [
+        {
+          "U": "537c46a821a1a1e86b76ea6a85a067c92ed1ca16a67ea38623cef5d0718d9d1b",
+          "p": "fae814f63b9ea9dc320075a25a2135efe411ac7df51c876901551a31ad4e3e6e",
+          "phi": "1023a8219379db4ae9c2f487dd5a213e6ec296e8e8a08856a7ce573678073020"
+        },
+        {
+          "U": "537c46a821a1a1e86b76ea6a85a067c92ed1ca16a67ea38623cef5d0718d9d1b",
+          "p": "fae814f63b9ea9dc320075a25a2135efe411ac7df51c876901551a31ad4e3e6e",
+          "phi": "1023a8219379db4ae9c2f487dd5a213e6ec296e8e8a08856a7ce573678073020"
+        },
+        {
+          "U": "537c46a821a1a1e86b76ea6a85a067c92ed1ca16a67ea38623cef5d0718d9d1b",
+          "p": "fae814f63b9ea9dc320075a25a2135efe411ac7df51c876901551a31ad4e3e6e",
+          "phi": "1023a8219379db4ae9c2f487dd5a213e6ec296e8e8a08856a7ce573678073020"
+        }
+      ]
+    },
+    {
+      "requirement": "Re100 identical native mesh for all three dt factors",
+      "passed": true,
+      "evidence": {
+        "neighbour": "cef11d208c7219702e9e64f3d89e5152060a5a24ef6acebab037f4aa1415719c",
+        "faces": "ac95a073844895e952456d2f66be7824fff56d3d1cc37f9d23e8c1e64e8bced1",
+        "points": "6777c09cef5f4a1f6c8c46a5a97dc7c8b409ba681b96abfc8a81ed1223204e65",
+        "owner": "7943fd7255d51c8456a3aa0fd8799844c7ff854af0374257ae490bf20f72a02f",
+        "boundary": "5117f6ffc04af7334c59fe33605ab05e99ee55bca35e5a73fc39e7323f831bdd"
+      }
+    },
+    {
+      "requirement": "timestep_Re1000_N300_d1 steady complete at common final time",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re1000_N300_d1/Re1000_N300/status.json"
+    },
+    {
+      "requirement": "timestep_Re1000_N300_d1 initial fields match recorded hashes",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re1000_N300_d1/Re1000_N300/0"
+    },
+    {
+      "requirement": "timestep_Re1000_N300_d2 steady complete at common final time",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re1000_N300_d2/Re1000_N300/status.json"
+    },
+    {
+      "requirement": "timestep_Re1000_N300_d2 initial fields match recorded hashes",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re1000_N300_d2/Re1000_N300/0"
+    },
+    {
+      "requirement": "timestep_Re1000_N300_d4 steady complete at common final time",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re1000_N300_d4/Re1000_N300/status.json"
+    },
+    {
+      "requirement": "timestep_Re1000_N300_d4 initial fields match recorded hashes",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/runs/timestep_Re1000_N300_d4/Re1000_N300/0"
+    },
+    {
+      "requirement": "Re1000 identical initial fields for all three dt factors",
+      "passed": true,
+      "evidence": [
+        {
+          "U": "278f292f72e62454d8bbfeb52edd6f10a9f8d460484a7b48b25f52cbe0080bb2",
+          "p": "77fc33efa7580b73593f3eacf3cd1a4915cc3b6f09609567bd96c6c6e05514cf",
+          "phi": "fca339708e1eea20fc5abb92435c53525494bb892f20cb9c94a30afdcc91a140"
+        },
+        {
+          "U": "278f292f72e62454d8bbfeb52edd6f10a9f8d460484a7b48b25f52cbe0080bb2",
+          "p": "77fc33efa7580b73593f3eacf3cd1a4915cc3b6f09609567bd96c6c6e05514cf",
+          "phi": "fca339708e1eea20fc5abb92435c53525494bb892f20cb9c94a30afdcc91a140"
+        },
+        {
+          "U": "278f292f72e62454d8bbfeb52edd6f10a9f8d460484a7b48b25f52cbe0080bb2",
+          "p": "77fc33efa7580b73593f3eacf3cd1a4915cc3b6f09609567bd96c6c6e05514cf",
+          "phi": "fca339708e1eea20fc5abb92435c53525494bb892f20cb9c94a30afdcc91a140"
+        }
+      ]
+    },
+    {
+      "requirement": "Re1000 identical native mesh for all three dt factors",
+      "passed": true,
+      "evidence": {
+        "neighbour": "c2d85128c600094b48aca14fbe572ed79971c1ec25e7f29f4760712ab22ec19b",
+        "faces": "52a83d8aa4bf6f6a7b2ca64479ee647f316a7ab79e46ff9ea02cb64290f5d178",
+        "points": "38ded916fd4eb6bf5261c322e2a28ecc2c9ade11db76fc4796c2e4ebe2c24a70",
+        "owner": "bd8dc952c57c748604008b6d612a3d17a1e92871aff9010120e1699d9649f1f5",
+        "boundary": "264320f53f9c99a290884057651a18b4e89e4fbf2b064851c8d6d94b35e03ca8"
+      }
+    },
+    {
+      "requirement": "fig10b_timestep_primary_centre_shifts companion exists",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/timestep/fig10b_timestep_primary_centre_shifts.pdf"
+    },
+    {
+      "requirement": "fig10c_timestep_vorticity_differences companion exists",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/timestep/fig10c_timestep_vorticity_differences.pdf"
+    },
+    {
+      "requirement": "Final time-step figures and all eight panels manually reviewed",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/automation/figures/timestep/qa/manual_review.json"
+    },
+    {
+      "requirement": "Every original project file unchanged",
+      "passed": true,
+      "evidence": {
+        "checked": 947,
+        "changed_or_missing": [],
+        "passed": true
+      }
+    }
+  ],
+  "completed": true,
+  "numbered_figures": 15,
+  "companion_figures": 2,
+  "panels": 59
+}

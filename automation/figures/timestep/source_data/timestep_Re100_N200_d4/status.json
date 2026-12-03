@@ -1,0 +1,73 @@
+{
+  "state": "completed",
+  "Re": 100,
+  "mesh": 200,
+  "config_sha256": "f6cbdb58158ef753fccad002779ce5893b080ddee6b59176d35bba248a80df68",
+  "nu": 0.01,
+  "steady": true,
+  "consecutive": 3,
+  "history": [
+    {
+      "time": 1.0,
+      "relative_rate": 0.00044474516518399953
+    },
+    {
+      "time": 2.0,
+      "relative_rate": 1.3178979930437174e-06
+    },
+    {
+      "time": 3.0,
+      "relative_rate": 8.521894244409022e-07
+    },
+    {
+      "time": 4.0,
+      "relative_rate": 5.482085813853103e-07
+    },
+    {
+      "time": 5.0,
+      "relative_rate": 3.4840132179662247e-07
+    },
+    {
+      "time": 6.0,
+      "relative_rate": 2.1954569212283798e-07
+    },
+    {
+      "time": 7.0,
+      "relative_rate": 1.377593166859161e-07
+    },
+    {
+      "time": 8.0,
+      "relative_rate": 8.631403883494627e-08
+    },
+    {
+      "time": 9.0,
+      "relative_rate": 5.407628745640778e-08
+    },
+    {
+      "time": 10.0,
+      "relative_rate": 3.389381207612816e-08
+    },
+    {
+      "time": 11.0,
+      "relative_rate": 2.125477342690416e-08
+    },
+    {
+      "time": 12.0,
+      "relative_rate": 1.3334531947382746e-08
+    }
+  ],
+  "max_courant": 0.0738211794226,
+  "elapsed_seconds": 418.237568843,
+  "initialization": {
+    "method": "identical-mesh steady restart",
+    "source": "runs/expanded_gamg/Re100_N200",
+    "source_time": 21.99999999995787,
+    "source_field_sha256": {
+      "U": "537c46a821a1a1e86b76ea6a85a067c92ed1ca16a67ea38623cef5d0718d9d1b",
+      "p": "fae814f63b9ea9dc320075a25a2135efe411ac7df51c876901551a31ad4e3e6e",
+      "phi": "1023a8219379db4ae9c2f487dd5a213e6ec296e8e8a08856a7ce573678073020"
+    },
+    "caution": "Steady-restart sensitivity, not transient-startup time-accuracy verification."
+  },
+  "final_time": 12.0
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "audit": "source",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig11_existing_DNN_loss.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig11_existing_DNN_loss.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig12_existing_DNN_direct_transfer.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig12_existing_DNN_direct_transfer.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig13_existing_DNN_absolute_errors.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig13_existing_DNN_absolute_errors.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig14_existing_DNN_Ghia_comparison.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig14_existing_DNN_Ghia_comparison.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig15_existing_DNN_physics_residuals.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig15_existing_DNN_physics_residuals.collision",
+    "exit_code": 0
+  }
+]

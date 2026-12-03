@@ -1,0 +1,96 @@
+{
+  "method": "Common steady initial state per Re, fixed same-grid U/p/phi, 12 convective times per branch, original steady gate retained.",
+  "limitation": "This tests sensitivity of the steady solution and relaxation over the stated interval; it does not establish transient time accuracy.",
+  "branches": [
+    {
+      "study": "timestep_Re100_N200_d1",
+      "config": "config/timestep_validation/timestep_Re100_N200_d1.yaml",
+      "Re": 100,
+      "mesh": 200,
+      "timestep_factor": 1,
+      "nominal_dt": 0.0014992503748125937,
+      "source_time": 21.99999999995787,
+      "relaxation_duration": 12,
+      "initial_field_sha256": {
+        "U": "537c46a821a1a1e86b76ea6a85a067c92ed1ca16a67ea38623cef5d0718d9d1b",
+        "p": "fae814f63b9ea9dc320075a25a2135efe411ac7df51c876901551a31ad4e3e6e",
+        "phi": "1023a8219379db4ae9c2f487dd5a213e6ec296e8e8a08856a7ce573678073020"
+      }
+    },
+    {
+      "study": "timestep_Re100_N200_d2",
+      "config": "config/timestep_validation/timestep_Re100_N200_d2.yaml",
+      "Re": 100,
+      "mesh": 200,
+      "timestep_factor": 2,
+      "nominal_dt": 0.0007496251874062968,
+      "source_time": 21.99999999995787,
+      "relaxation_duration": 12,
+      "initial_field_sha256": {
+        "U": "537c46a821a1a1e86b76ea6a85a067c92ed1ca16a67ea38623cef5d0718d9d1b",
+        "p": "fae814f63b9ea9dc320075a25a2135efe411ac7df51c876901551a31ad4e3e6e",
+        "phi": "1023a8219379db4ae9c2f487dd5a213e6ec296e8e8a08856a7ce573678073020"
+      }
+    },
+    {
+      "study": "timestep_Re100_N200_d4",
+      "config": "config/timestep_validation/timestep_Re100_N200_d4.yaml",
+      "Re": 100,
+      "mesh": 200,
+      "timestep_factor": 4,
+      "nominal_dt": 0.0003748125937031484,
+      "source_time": 21.99999999995787,
+      "relaxation_duration": 12,
+      "initial_field_sha256": {
+        "U": "537c46a821a1a1e86b76ea6a85a067c92ed1ca16a67ea38623cef5d0718d9d1b",
+        "p": "fae814f63b9ea9dc320075a25a2135efe411ac7df51c876901551a31ad4e3e6e",
+        "phi": "1023a8219379db4ae9c2f487dd5a213e6ec296e8e8a08856a7ce573678073020"
+      }
+    },
+    {
+      "study": "timestep_Re1000_N300_d1",
+      "config": "config/timestep_validation/timestep_Re1000_N300_d1.yaml",
+      "Re": 1000,
+      "mesh": 300,
+      "timestep_factor": 1,
+      "nominal_dt": 0.001,
+      "source_time": 41.99999999999602,
+      "relaxation_duration": 12,
+      "initial_field_sha256": {
+        "U": "278f292f72e62454d8bbfeb52edd6f10a9f8d460484a7b48b25f52cbe0080bb2",
+        "p": "77fc33efa7580b73593f3eacf3cd1a4915cc3b6f09609567bd96c6c6e05514cf",
+        "phi": "fca339708e1eea20fc5abb92435c53525494bb892f20cb9c94a30afdcc91a140"
+      }
+    },
+    {
+      "study": "timestep_Re1000_N300_d2",
+      "config": "config/timestep_validation/timestep_Re1000_N300_d2.yaml",
+      "Re": 1000,
+      "mesh": 300,
+      "timestep_factor": 2,
+      "nominal_dt": 0.0005,
+      "source_time": 41.99999999999602,
+      "relaxation_duration": 12,
+      "initial_field_sha256": {
+        "U": "278f292f72e62454d8bbfeb52edd6f10a9f8d460484a7b48b25f52cbe0080bb2",
+        "p": "77fc33efa7580b73593f3eacf3cd1a4915cc3b6f09609567bd96c6c6e05514cf",
+        "phi": "fca339708e1eea20fc5abb92435c53525494bb892f20cb9c94a30afdcc91a140"
+      }
+    },
+    {
+      "study": "timestep_Re1000_N300_d4",
+      "config": "config/timestep_validation/timestep_Re1000_N300_d4.yaml",
+      "Re": 1000,
+      "mesh": 300,
+      "timestep_factor": 4,
+      "nominal_dt": 0.00025,
+      "source_time": 41.99999999999602,
+      "relaxation_duration": 12,
+      "initial_field_sha256": {
+        "U": "278f292f72e62454d8bbfeb52edd6f10a9f8d460484a7b48b25f52cbe0080bb2",
+        "p": "77fc33efa7580b73593f3eacf3cd1a4915cc3b6f09609567bd96c6c6e05514cf",
+        "phi": "fca339708e1eea20fc5abb92435c53525494bb892f20cb9c94a30afdcc91a140"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "state": "completed",
+  "models": [
+    "full_two",
+    "full_four",
+    "full_six",
+    "legacy_Re100"
+  ],
+  "Re": [
+    100,
+    500,
+    700,
+    1200
+  ],
+  "rows": 64,
+  "model_seal": {
+    "full_two": "ac70215b1c053bf1f971d74c66580679e5e8f2605df3653c1caa005810dcd695",
+    "full_four": "f66027c570374816ad37a95a5863986cb11deb72a5fe15c90fa4e04862359954",
+    "full_six": "b4546f39f2c46ac53b17a9628504e475e55ff4c0b5e4bb8839b5910e16c80d07",
+    "legacy_Re100": "1135804b966ddf4f866fe6641ba0c35af87d931e193d9aeab5d0b234d275e49d"
+  },
+  "tables_sha256": {
+    "comparison/full_metrics.csv": "836847b626e3a7d4059836332ad8329aa95b7dc93194460e8b7eb6f29edac39f",
+    "comparison/full_continuity.csv": "4a720dcd17f4003275da62559807c49278d10c63e8d4a75c6176f36fc067a738",
+    "comparison/full_group_summary.csv": "566f049bdbb565d6376a8153f238ede23f0deed7fcdbf302cce1764111ecb3ec",
+    "interpolation/full_metrics.csv": "e6213801013b378a8976485f234e8523c18ba25418647d5982a46ccdc99074f5",
+    "extrapolation/full_metrics.csv": "1787a9889f6640a561922a022dc21bf20d7b475e9cbc6eb7840a0afacb3b44a2"
+  }
+}

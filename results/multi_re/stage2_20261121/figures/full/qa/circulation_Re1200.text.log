@@ -1,0 +1,10 @@
+{
+  "pdf": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/circulation_Re1200.pdf",
+  "auditable": true,
+  "minimum_required_pt": 5.0,
+  "minimum_found_pt": 5.25,
+  "text_run_count": 51,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": []
+}

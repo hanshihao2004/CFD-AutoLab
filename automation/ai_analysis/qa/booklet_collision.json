@@ -1,0 +1,23 @@
+{
+  "pdf": "/mnt/c/Users/14581/Documents/Codex/2026-11-19/referenced-chatgpt-conversation-this-is-an/outputs/ai_figures_11_to_15/现有DNN图11至图15汇总.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 5,
+  "visible_text_box_count": 336,
+  "text_trace_count": 366,
+  "stroke_path_count": 498,
+  "filled_region_count": 265,
+  "image_region_count": 25,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": []
+}

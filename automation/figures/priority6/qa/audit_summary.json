@@ -1,0 +1,54 @@
+[
+  {
+    "audit": "source",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig01_Re100_grid_centerlines.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig01_Re100_grid_centerlines.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig04_ghia_centerlines.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig04_ghia_centerlines.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig05_speed_fields.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig05_speed_fields.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig06_streamlines.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig06_streamlines.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig07_signed_vorticity.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig07_signed_vorticity.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig09_primary_vortex.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig09_primary_vortex.collision",
+    "exit_code": 0
+  }
+]

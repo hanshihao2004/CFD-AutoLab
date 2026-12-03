@@ -1,0 +1,60 @@
+{
+  "train": [
+    {
+      "Re": 100,
+      "role": "train",
+      "samples": 10000,
+      "native_mesh": 200,
+      "native_samples": 40000,
+      "source": "automation/runs/expanded_gamg/Re100_N200/exports/fullfield.csv",
+      "source_sha256": "e7a8f889614743758b82b9704a8d7cadf3728035daabab8af686bd93126f2e0b",
+      "pressure_native_mean_over_U2": -0.01642240082780479,
+      "pressure_interpolated_mean_removed": -5.684341886080802e-18,
+      "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+      "npz_sha256": "89205f00ba413463816cfba6fcab617dccfc24f2d89d03faf7bcc6f0568d8511",
+      "csv_sha256": "da2f3d1c6dbe6e8b99a1c36d796688be2b93027b3a1dca24c08f7a05e298acaf",
+      "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+      "created_at": 1795232648.7248056
+    },
+    {
+      "Re": 1000,
+      "role": "train",
+      "samples": 10000,
+      "native_mesh": 300,
+      "native_samples": 90000,
+      "source": "automation/runs/expanded_gamg/Re1000_N300/exports/fullfield.csv",
+      "source_sha256": "2f7e5e5e9003ba0f44e7b0ab28470f165b785461f59fee0c466f14c31573d0dd",
+      "pressure_native_mean_over_U2": -0.04475622336943615,
+      "pressure_interpolated_mean_removed": -2.4471847649635947e-06,
+      "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+      "npz_sha256": "6cb42cc3da34b2444b54ef4b0e6e848fe8fc2bbdf958aea91dceccdef523b6ba",
+      "csv_sha256": "bd0e274aa6db07468d0775282ecd28ddcc09d1bbe9e124e36bb5e24eb3aa33c8",
+      "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+      "created_at": 1795234852.3172514
+    }
+  ],
+  "validation": [
+    {
+      "Re": 300,
+      "role": "validation",
+      "samples": 10000,
+      "native_mesh": 200,
+      "native_samples": 40000,
+      "source": "automation/runs/multi_re_pilot_v1/Re300_N200/exports/fullfield.csv",
+      "source_sha256": "4b3b2cec4b5f9eaaa947362dd47bd8e3a426bf8e2ab90d782808731081f47a5d",
+      "pressure_native_mean_over_U2": -0.03232514517700164,
+      "pressure_interpolated_mean_removed": -4.618527782440651e-18,
+      "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+      "npz_sha256": "f8f5a267767fd4f34ad352cf9c08f693f8b70173075a8e42b95116bb62ec9664",
+      "csv_sha256": "f542c72c718706118e2db73cc989fc39dcc805166728d6af652aa942f1266bdf",
+      "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+      "created_at": 1795233756.6458323
+    }
+  ],
+  "benchmark_read": false,
+  "normalization_fit_only": [
+    100,
+    1000
+  ],
+  "samples_per_condition": 10000
+}

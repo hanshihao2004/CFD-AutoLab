@@ -1,0 +1,38 @@
+[
+  {
+    "figure": "fig04_ghia_centerlines",
+    "panels": 6,
+    "width_mm": 182.88,
+    "height_mm": 121.91999999999999
+  },
+  {
+    "figure": "fig01_Re100_grid_centerlines",
+    "panels": 2,
+    "width_mm": 182.88,
+    "height_mm": 73.66
+  },
+  {
+    "figure": "fig05_speed_fields",
+    "panels": 3,
+    "width_mm": 182.88,
+    "height_mm": 72.39
+  },
+  {
+    "figure": "fig06_streamlines",
+    "panels": 3,
+    "width_mm": 182.88,
+    "height_mm": 72.39
+  },
+  {
+    "figure": "fig07_signed_vorticity",
+    "panels": 3,
+    "width_mm": 182.88,
+    "height_mm": 72.39
+  },
+  {
+    "figure": "fig09_primary_vortex",
+    "panels": 2,
+    "width_mm": 182.88,
+    "height_mm": 91.44
+  }
+]

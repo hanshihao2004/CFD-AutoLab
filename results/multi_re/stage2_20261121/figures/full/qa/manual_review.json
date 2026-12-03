@@ -1,0 +1,414 @@
+{
+  "passed": true,
+  "panels_reviewed": 58,
+  "reviews": [
+    {
+      "figure": "fields_Re500",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD speed: entire cavity, lid and low-speed vortex core readable on a shared row scale.",
+      "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+    },
+    {
+      "figure": "fields_Re500",
+      "panel": "b",
+      "passed": true,
+      "observations": "Six-condition prediction: main speed pattern reproduced; small near-wall differences retained.",
+      "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+    },
+    {
+      "figure": "fields_Re500",
+      "panel": "c",
+      "passed": true,
+      "observations": "CFD zero-mean pressure: corner extrema retained; linear full-range scale gives low bulk contrast.",
+      "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+    },
+    {
+      "figure": "fields_Re500",
+      "panel": "d",
+      "passed": true,
+      "observations": "Predicted zero-mean pressure: same scale as CFD; absolute-error figure reveals bulk differences.",
+      "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+    },
+    {
+      "figure": "fields_Re700",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD speed: entire cavity, lid and low-speed vortex core readable on a shared row scale.",
+      "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+    },
+    {
+      "figure": "fields_Re700",
+      "panel": "b",
+      "passed": true,
+      "observations": "Six-condition prediction: main speed pattern reproduced; small near-wall differences retained.",
+      "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+    },
+    {
+      "figure": "fields_Re700",
+      "panel": "c",
+      "passed": true,
+      "observations": "CFD zero-mean pressure: corner extrema retained; linear full-range scale gives low bulk contrast.",
+      "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+    },
+    {
+      "figure": "fields_Re700",
+      "panel": "d",
+      "passed": true,
+      "observations": "Predicted zero-mean pressure: same scale as CFD; absolute-error figure reveals bulk differences.",
+      "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+    },
+    {
+      "figure": "fields_Re1200",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD speed: entire cavity, lid and low-speed vortex core readable on a shared row scale.",
+      "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+    },
+    {
+      "figure": "fields_Re1200",
+      "panel": "b",
+      "passed": true,
+      "observations": "Six-condition prediction: main speed pattern reproduced; small near-wall differences retained.",
+      "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+    },
+    {
+      "figure": "fields_Re1200",
+      "panel": "c",
+      "passed": true,
+      "observations": "CFD zero-mean pressure: corner extrema retained; linear full-range scale gives low bulk contrast.",
+      "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+    },
+    {
+      "figure": "fields_Re1200",
+      "panel": "d",
+      "passed": true,
+      "observations": "Predicted zero-mean pressure: same scale as CFD; absolute-error figure reveals bulk differences.",
+      "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "a",
+      "passed": true,
+      "observations": "u Re500: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "b",
+      "passed": true,
+      "observations": "u Re700: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "c",
+      "passed": true,
+      "observations": "u Re1200: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "d",
+      "passed": true,
+      "observations": "v Re500: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "e",
+      "passed": true,
+      "observations": "v Re700: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "f",
+      "passed": true,
+      "observations": "v Re1200: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "g",
+      "passed": true,
+      "observations": "p Re500: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "h",
+      "passed": true,
+      "observations": "p Re700: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "i",
+      "passed": true,
+      "observations": "p Re1200: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+      "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "a",
+      "passed": true,
+      "observations": "Vertical u(y) Re500: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+      "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "b",
+      "passed": true,
+      "observations": "Vertical u(y) Re700: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+      "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "c",
+      "passed": true,
+      "observations": "Vertical u(y) Re1200: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+      "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "d",
+      "passed": true,
+      "observations": "Horizontal v(x) Re500: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+      "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "e",
+      "passed": true,
+      "observations": "Horizontal v(x) Re700: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+      "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "f",
+      "passed": true,
+      "observations": "Horizontal v(x) Re1200: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+      "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD streamlines: clockwise primary vortex and bottom-corner recirculation readable.",
+      "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "b",
+      "passed": true,
+      "observations": "DNN streamlines: primary vortex captured; corner shape and local trajectory differences remain visible.",
+      "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "c",
+      "passed": true,
+      "observations": "CFD signed vorticity: clockwise core and opposite-signed near-wall layers have readable symmetric scale.",
+      "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "d",
+      "passed": true,
+      "observations": "DNN signed vorticity: principal pattern captured, finite-difference texture retained without smoothing.",
+      "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+    },
+    {
+      "figure": "circulation_Re700",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD streamlines: clockwise primary vortex and bottom-corner recirculation readable.",
+      "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+    },
+    {
+      "figure": "circulation_Re700",
+      "panel": "b",
+      "passed": true,
+      "observations": "DNN streamlines: primary vortex captured; corner shape and local trajectory differences remain visible.",
+      "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+    },
+    {
+      "figure": "circulation_Re700",
+      "panel": "c",
+      "passed": true,
+      "observations": "CFD signed vorticity: clockwise core and opposite-signed near-wall layers have readable symmetric scale.",
+      "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+    },
+    {
+      "figure": "circulation_Re700",
+      "panel": "d",
+      "passed": true,
+      "observations": "DNN signed vorticity: principal pattern captured, finite-difference texture retained without smoothing.",
+      "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+    },
+    {
+      "figure": "circulation_Re1200",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD streamlines: clockwise primary vortex and bottom-corner recirculation readable.",
+      "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+    },
+    {
+      "figure": "circulation_Re1200",
+      "panel": "b",
+      "passed": true,
+      "observations": "DNN streamlines: primary vortex captured; corner shape and local trajectory differences remain visible.",
+      "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+    },
+    {
+      "figure": "circulation_Re1200",
+      "panel": "c",
+      "passed": true,
+      "observations": "CFD signed vorticity: clockwise core and opposite-signed near-wall layers have readable symmetric scale.",
+      "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+    },
+    {
+      "figure": "circulation_Re1200",
+      "panel": "d",
+      "passed": true,
+      "observations": "DNN signed vorticity: principal pattern captured, finite-difference texture retained without smoothing.",
+      "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD Re500: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+      "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "b",
+      "passed": true,
+      "observations": "CFD Re700: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+      "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "c",
+      "passed": true,
+      "observations": "CFD Re1200: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+      "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "d",
+      "passed": true,
+      "observations": "DNN Re500: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+      "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "e",
+      "passed": true,
+      "observations": "DNN Re700: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+      "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "f",
+      "passed": true,
+      "observations": "DNN Re1200: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+      "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+    },
+    {
+      "figure": "training_validation_loss",
+      "panel": "a",
+      "passed": true,
+      "observations": "Every recorded training epoch shown for all three models; actual stopping lengths differ and loss is not smoothed.",
+      "pdf_sha256": "0bbc6d375ede771b902e25aa637081002d436af1bf1093c74057e681bc3dfd9e"
+    },
+    {
+      "figure": "training_validation_loss",
+      "panel": "b",
+      "passed": true,
+      "observations": "Whole-Re300 validation shown only at recorded evaluations; two-condition validation rises, while its best early checkpoint is retained. Footer warns that model-specific standardised losses are not directly comparable.",
+      "pdf_sha256": "0bbc6d375ede771b902e25aa637081002d436af1bf1093c74057e681bc3dfd9e"
+    },
+    {
+      "figure": "interpolation_extrapolation_errors",
+      "panel": "a",
+      "passed": true,
+      "observations": "u: all four models and three Re bars retained, including large legacy errors; abbreviated interpolation/extrapolation labels expanded in footer and no longer overlap.",
+      "pdf_sha256": "a846e1141244812cab181e66ef012bfd7696346bf1d9ca85061a66fa3f278c51"
+    },
+    {
+      "figure": "interpolation_extrapolation_errors",
+      "panel": "b",
+      "passed": true,
+      "observations": "v: all four models and three Re bars retained, including large legacy errors; abbreviated interpolation/extrapolation labels expanded in footer and no longer overlap.",
+      "pdf_sha256": "a846e1141244812cab181e66ef012bfd7696346bf1d9ca85061a66fa3f278c51"
+    },
+    {
+      "figure": "interpolation_extrapolation_errors",
+      "panel": "c",
+      "passed": true,
+      "observations": "p: all four models and three Re bars retained, including large legacy errors; abbreviated interpolation/extrapolation labels expanded in footer and no longer overlap.",
+      "pdf_sha256": "a846e1141244812cab181e66ef012bfd7696346bf1d9ca85061a66fa3f278c51"
+    },
+    {
+      "figure": "training_condition_count",
+      "panel": "a",
+      "passed": true,
+      "observations": "Velocity errors at actual2/4/6-condition experiments decrease for these three test cases; line styles distinguish Re, no invented intervals or fitted order.",
+      "pdf_sha256": "ef9de7cbbc4666fe57fccadc0c6ae1bb706d756b2b93336c14822dcd8fdf68d7"
+    },
+    {
+      "figure": "training_condition_count",
+      "panel": "b",
+      "passed": true,
+      "observations": "Pressure errors shown on a common percentage axis; single-seed coverage and update-count limitations are documented.",
+      "pdf_sha256": "ef9de7cbbc4666fe57fccadc0c6ae1bb706d756b2b93336c14822dcd8fdf68d7"
+    },
+    {
+      "figure": "Re100_single_multi_comparison",
+      "panel": "a",
+      "passed": true,
+      "observations": "CFD speed: full Re100 reference visible on shared speed scale.",
+      "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+    },
+    {
+      "figure": "Re100_single_multi_comparison",
+      "panel": "b",
+      "passed": true,
+      "observations": "Original Re100 DNN speed: historical baseline and its local differences retained; two-line title clear of panel label.",
+      "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+    },
+    {
+      "figure": "Re100_single_multi_comparison",
+      "panel": "c",
+      "passed": true,
+      "observations": "Six-condition DNN speed: trained-condition comparison visible with matched scale.",
+      "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+    },
+    {
+      "figure": "Re100_single_multi_comparison",
+      "panel": "d",
+      "passed": true,
+      "observations": "CFD pressure: full corner range retained, bulk contrast limited by extrema.",
+      "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+    },
+    {
+      "figure": "Re100_single_multi_comparison",
+      "panel": "e",
+      "passed": true,
+      "observations": "Original pressure: two-line title now clear of panel e; zero-mean historical prediction retained.",
+      "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+    },
+    {
+      "figure": "Re100_single_multi_comparison",
+      "panel": "f",
+      "passed": true,
+      "observations": "Six-condition pressure: same pressure scale as other columns; no field clipping.",
+      "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+    }
+  ],
+  "reviewed_at": 1795251623.4692535,
+  "claim_scope": "Six-condition model physical benchmark; final500/700 interpolation and1200 extrapolation. One seed; derivative and wall deviations retained; no model tuning after benchmark."
+}

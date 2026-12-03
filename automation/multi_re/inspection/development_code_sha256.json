@@ -1,0 +1,12 @@
+{
+  "scripts/multi_re/benchmark.py": "bbb6048fe97037c06cee22507e809170da2cb524166d73212f9de77f0f150c6a",
+  "scripts/multi_re/common.py": "725d7a4a4a7f436dc416bacb746eef6aa1324ae7272df1e95d048cd70a3d9613",
+  "scripts/multi_re/evaluate.py": "3f602ce233159a28d509861ade7d97437f41c3b469f7dcbe1f03e6ccc32d4cff",
+  "scripts/multi_re/audit_pdf_text.py": "11b8f3ec50bc13e2bd8561eeb7cd204307f4ce5a70ac57fa24c809ce1b9c252c",
+  "scripts/multi_re/train.py": "cd82aeef441bba5aeb79c1ead576d210c03fe0b99194e9e1250fd54300b2a11e",
+  "scripts/multi_re/audit_panel_alignment.py": "43958e6b49d897f326ff64e73cbed0bf057e17c06533b5b57d3dededf8111e76",
+  "scripts/multi_re/validate_figure.py": "c548e180d31fc1557cbfcd452ab78c7a969273a80b311068aa80acfe86ecfd90",
+  "scripts/multi_re/audit_figure_collisions.py": "841ede7dcaefa3ab11576b5ba52375d1678a71f77d39f553d5464e81b0699283",
+  "scripts/multi_re/prepare.py": "e084a0b3340519a59eda152363a586ba591552a0da621b4d3345fd555f781258",
+  "scripts/multi_re/plot.py": "f30d029d47496b1c22cb4c79e03c88f53e6632a9e2bc3d227e2600b256a2d7c0"
+}

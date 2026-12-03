@@ -1,0 +1,8 @@
+[
+  {
+    "run": "pilot_three",
+    "normalization_train_only_verified": true,
+    "selected_epoch_is_validation_minimum": true,
+    "Re100_1000_max_prediction_difference": 0.1260523945093155
+  }
+]

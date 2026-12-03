@@ -1,0 +1,16 @@
+{
+  "project": "/home/han123/CFD_AI",
+  "original_file_count": 947,
+  "foam": "OpenFOAM v2606",
+  "baseline": "cases/cavity_Re100, 50x50x1, U=L=1, nu=0.01",
+  "scripts": [
+    "scripts/train_dnn.py",
+    "scripts/prepare_data.py",
+    "scripts/plot_predictions.py",
+    "data/compare_steady.py",
+    "data/compare_fullfield.py"
+  ],
+  "preserved_model": "models/dnn_Re100.pth",
+  "environment": "Isolated .venv under automation; original Python environment unchanged",
+  "template": "Only 0/U, 0/p, transportProperties and four system dictionaries copied; no time results, mesh or logs"
+}

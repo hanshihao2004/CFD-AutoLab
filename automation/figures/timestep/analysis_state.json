@@ -1,0 +1,10 @@
+{
+  "complete_Re": [
+    100,
+    1000
+  ],
+  "pending": [],
+  "complete": true,
+  "method": "Common steady initial state per Re, fixed same-grid U/p/phi, 12 convective times per branch, original steady gate retained.",
+  "limitation": "This tests sensitivity of the steady solution and relaxation over the stated interval; it does not establish transient time accuracy."
+}

@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "verified_at": 1795251865.2013729,
+  "requirements": 78,
+  "archive_members_verified": 717,
+  "archive_sha256": "10d79f430ee79fc2022ed15033bc7b0b66ffd0940faa9470c56d7bc0ace7c6c1",
+  "portable_replay_steps": [
+    {
+      "step": "prepare_training",
+      "exit_code": 0,
+      "output_tail": "er_U2\": -0.04475622336943615,\n    \"pressure_interpolated_mean_removed\": -2.4471847649635947e-06,\n    \"protocol_sha256\": \"3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9\",\n    \"npz_sha256\": \"6cb42cc3da34b2444b54ef4b0e6e848fe8fc2bbdf958aea91dceccdef523b6ba\",\n    \"csv_sha256\": \"bd0e274aa6db07468d0775282ecd28ddcc09d1bbe9e124e36bb5e24eb3aa33c8\",\n    \"sampling\": \"All 100x100 common cell centres, bilinear interpolation without extrapolation\",\n    \"created_at\": 1795234852.3172514\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "prepare_benchmark",
+      "exit_code": 0,
+      "output_tail": "ver_U2\": -0.045858642656665484,\n    \"pressure_interpolated_mean_removed\": -2.45967478767426e-06,\n    \"protocol_sha256\": \"3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9\",\n    \"npz_sha256\": \"0091d175c14e8d559374051a554a463dc9c1a1a1e291f9fede961d4c5850a75b\",\n    \"csv_sha256\": \"b67cdaeece41655806491b1d2413b37a0b1d54490f5620f21ef983f24d69145b\",\n    \"sampling\": \"All 100x100 common cell centres, bilinear interpolation without extrapolation\",\n    \"created_at\": 1795251326.0537782\n  }\n]\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "verify_selected_model",
+      "exit_code": 0,
+      "output_tail": "Already selected full_six\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "verify_sealed_benchmark",
+      "exit_code": 0,
+      "output_tail": "Already completed and verified full\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "evaluate",
+      "exit_code": 0,
+      "output_tail": "{\n  \"phase\": \"full\",\n  \"cases\": 16,\n  \"passed\": true\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "step": "plot",
+      "exit_code": 0,
+      "output_tail": "{\n  \"figures\": 13,\n  \"panels\": 58,\n  \"output\": \"/tmp/cfd-autolab-delivery-awng6gfa/results/multi_re/stage2_20261121/figures/full\"\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "replay_selected_weights_unchanged": true,
+  "original_verification": {
+    "checked": 947,
+    "changed_or_missing": [],
+    "passed": true
+  },
+  "protected_files": 123,
+  "final_code_files": 27,
+  "full_figures": 13,
+  "full_panels": 58,
+  "full_metric_rows": 64
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "figure": "fig10_timestep_centrelines",
+    "panel": "a",
+    "visual_review": "passed",
+    "observations": "All three curves retained and nearly overlapping; numerical differences explicitly annotated. Matched row axes and separate Re columns. Legends, titles and labels readable.",
+    "pdf_sha256": "eb2fb506c7708fdb872d28ab092e58f0bcb8124322e49b537f8976d4fe037572",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  },
+  {
+    "figure": "fig10_timestep_centrelines",
+    "panel": "b",
+    "visual_review": "passed",
+    "observations": "All three curves retained and nearly overlapping; numerical differences explicitly annotated. Matched row axes and separate Re columns. Legends, titles and labels readable.",
+    "pdf_sha256": "eb2fb506c7708fdb872d28ab092e58f0bcb8124322e49b537f8976d4fe037572",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  },
+  {
+    "figure": "fig10_timestep_centrelines",
+    "panel": "c",
+    "visual_review": "passed",
+    "observations": "All three curves retained and nearly overlapping; numerical differences explicitly annotated. Matched row axes and separate Re columns. Legends, titles and labels readable.",
+    "pdf_sha256": "eb2fb506c7708fdb872d28ab092e58f0bcb8124322e49b537f8976d4fe037572",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  },
+  {
+    "figure": "fig10_timestep_centrelines",
+    "panel": "d",
+    "visual_review": "passed",
+    "observations": "All three curves retained and nearly overlapping; numerical differences explicitly annotated. Matched row axes and separate Re columns. Legends, titles and labels readable.",
+    "pdf_sha256": "eb2fb506c7708fdb872d28ab092e58f0bcb8124322e49b537f8976d4fe037572",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  },
+  {
+    "figure": "fig10b_timestep_primary_centre_shifts",
+    "panel": "a",
+    "visual_review": "passed",
+    "observations": "Both coordinate changes readable with common vertical limits. Three actual step factors shown; joining lines are visual guides. Signed sub-micro-L displacements retain sign.",
+    "pdf_sha256": "92957dc8d3763f39b188ec223779fac32eb538f6e858a53bd1900bd4152e1ac6",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  },
+  {
+    "figure": "fig10b_timestep_primary_centre_shifts",
+    "panel": "b",
+    "visual_review": "passed",
+    "observations": "Both coordinate changes readable with common vertical limits. Three actual step factors shown; joining lines are visual guides. Signed sub-micro-L displacements retain sign.",
+    "pdf_sha256": "92957dc8d3763f39b188ec223779fac32eb538f6e858a53bd1900bd4152e1ac6",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  },
+  {
+    "figure": "fig10c_timestep_vorticity_differences",
+    "panel": "a",
+    "visual_review": "passed",
+    "observations": "Both complete domains inspected including corners. Signed differences share a symmetric logarithmic colour mapping; no clipping. Label and threshold separate from axes.",
+    "pdf_sha256": "13972335175ec92e4d71296a80737a306e21cebed23bbbe33e8897bef0aaf699",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  },
+  {
+    "figure": "fig10c_timestep_vorticity_differences",
+    "panel": "b",
+    "visual_review": "passed",
+    "observations": "Both complete domains inspected including corners. Signed differences share a symmetric logarithmic colour mapping; no clipping. Label and threshold separate from axes.",
+    "pdf_sha256": "13972335175ec92e4d71296a80737a306e21cebed23bbbe33e8897bef0aaf699",
+    "uncertainty": "Single deterministic solution per branch; no statistical error bars.",
+    "limitation": "Identical-field steady restart, not verification of transient-startup accuracy."
+  }
+]

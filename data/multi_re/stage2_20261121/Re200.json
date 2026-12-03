@@ -1,0 +1,16 @@
+{
+  "Re": 200,
+  "role": "train",
+  "samples": 10000,
+  "native_mesh": 200,
+  "native_samples": 40000,
+  "source": "automation/runs/multi_re_pilot_v1/Re200_N200/exports/fullfield.csv",
+  "source_sha256": "118b34b6e62bfc0020e9da62abc43c6d1d99edaff78d6dc6570ce21903838a3c",
+  "pressure_native_mean_over_U2": -0.026381255844355012,
+  "pressure_interpolated_mean_removed": -3.552713678800501e-18,
+  "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+  "npz_sha256": "55eb41f78a92d17253c97762c8f4c3e01b0b7c04fca1b43434639037ee287a87",
+  "csv_sha256": "b7431a7f8a1c7d1837694cf1328eff225819e56ce8f532cc75586c78e7b70eb7",
+  "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+  "created_at": 1795233586.910868
+}

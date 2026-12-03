@@ -1,0 +1,29 @@
+{
+  "primary": {
+    "x": 0.6157029700564018,
+    "y": 0.7373624400449598,
+    "psi": -0.10348463672954802,
+    "node_x": 0.615,
+    "node_y": 0.735,
+    "method": "local quadratic extremum of reconstructed streamfunction"
+  },
+  "secondary_candidates": [
+    {
+      "x": 0.03419170358104503,
+      "y": 0.03421275489057383,
+      "psi": 1.7195996041164618e-06,
+      "node_x": 0.035,
+      "node_y": 0.035,
+      "method": "local quadratic extremum of reconstructed streamfunction"
+    },
+    {
+      "x": 0.9427485627537674,
+      "y": 0.06172135494735999,
+      "psi": 1.254411375875273e-05,
+      "node_x": 0.9400000000000001,
+      "node_y": 0.06,
+      "method": "local quadratic extremum of reconstructed streamfunction"
+    }
+  ],
+  "note": "Derived from a discrete Poisson reconstruction; secondary candidates require mesh/flow inspection."
+}

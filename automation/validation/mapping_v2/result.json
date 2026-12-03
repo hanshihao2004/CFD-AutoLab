@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "source": "/home/han123/CFD_AI/automation/runs/expanded_gamg/Re100_N50",
+  "target": "/home/han123/CFD_AI/automation/validation/mapping_v2/Re100_N100",
+  "source_unchanged": true,
+  "velocity_norm": 26.05391368521935
+}

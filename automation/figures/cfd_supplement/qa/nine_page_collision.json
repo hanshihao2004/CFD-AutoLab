@@ -1,0 +1,23 @@
+{
+  "pdf": "/mnt/c/Users/14581/Documents/Codex/2026-11-19/referenced-chatgpt-conversation-this-is-an/outputs/cfd_figures_01_to_09/CFD图1至图9汇总.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 9,
+  "visible_text_box_count": 340,
+  "text_trace_count": 350,
+  "stroke_path_count": 1418,
+  "filled_region_count": 539,
+  "image_region_count": 11,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": []
+}

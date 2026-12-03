@@ -1,0 +1,20 @@
+[
+  {
+    "run": "full_two",
+    "normalization_train_only_verified": true,
+    "selected_epoch_is_validation_minimum": true,
+    "Re100_1000_max_prediction_difference": 0.2422669678926468
+  },
+  {
+    "run": "full_four",
+    "normalization_train_only_verified": true,
+    "selected_epoch_is_validation_minimum": true,
+    "Re100_1000_max_prediction_difference": 0.18060258030891418
+  },
+  {
+    "run": "full_six",
+    "normalization_train_only_verified": true,
+    "selected_epoch_is_validation_minimum": true,
+    "Re100_1000_max_prediction_difference": 0.18157459795475006
+  }
+]

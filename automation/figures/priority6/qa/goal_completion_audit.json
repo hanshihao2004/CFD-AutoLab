@@ -1,0 +1,24 @@
+{
+  "completed_figures": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    9
+  ],
+  "incomplete_figures": [
+    2,
+    3,
+    8,
+    10
+  ],
+  "deferred_AI_figures": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "phase": "Six explicitly prioritised figures completed and verified; broader goal remains active."
+}

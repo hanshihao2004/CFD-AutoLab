@@ -1,0 +1,10 @@
+{
+  "pdf": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/training_condition_count.pdf",
+  "auditable": true,
+  "minimum_required_pt": 5.0,
+  "minimum_found_pt": 7.5,
+  "text_run_count": 29,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": []
+}

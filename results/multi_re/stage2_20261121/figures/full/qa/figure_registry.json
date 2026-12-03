@@ -1,0 +1,80 @@
+[
+  {
+    "figure": "fields_Re500",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 137.16
+  },
+  {
+    "figure": "fields_Re700",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 137.16
+  },
+  {
+    "figure": "fields_Re1200",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 137.16
+  },
+  {
+    "figure": "absolute_errors",
+    "panels": 9,
+    "width_mm": 182.88,
+    "height_mm": 180.33999999999997
+  },
+  {
+    "figure": "centreline_comparison",
+    "panels": 6,
+    "width_mm": 182.88,
+    "height_mm": 129.54
+  },
+  {
+    "figure": "circulation_Re500",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 142.23999999999998
+  },
+  {
+    "figure": "circulation_Re700",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 142.23999999999998
+  },
+  {
+    "figure": "circulation_Re1200",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 142.23999999999998
+  },
+  {
+    "figure": "continuity_residuals",
+    "panels": 6,
+    "width_mm": 182.88,
+    "height_mm": 137.16
+  },
+  {
+    "figure": "training_validation_loss",
+    "panels": 2,
+    "width_mm": 182.88,
+    "height_mm": 86.36
+  },
+  {
+    "figure": "interpolation_extrapolation_errors",
+    "panels": 3,
+    "width_mm": 182.88,
+    "height_mm": 88.89999999999999
+  },
+  {
+    "figure": "training_condition_count",
+    "panels": 2,
+    "width_mm": 182.88,
+    "height_mm": 86.36
+  },
+  {
+    "figure": "Re100_single_multi_comparison",
+    "panels": 6,
+    "width_mm": 182.88,
+    "height_mm": 127.0
+  }
+]

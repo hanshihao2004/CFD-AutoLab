@@ -1,0 +1,43 @@
+{
+  "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+  "train_Re": [
+    100,
+    400,
+    800,
+    1000
+  ],
+  "validation_Re": [
+    300
+  ],
+  "model": {
+    "hidden": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "activation": "ReLU",
+    "inputs": [
+      "x/L",
+      "y/L",
+      "log10Re"
+    ],
+    "outputs": [
+      "u/U",
+      "v/U",
+      "p_zero_mean/U2"
+    ]
+  },
+  "optimization": {
+    "seed": 20261121,
+    "epochs": 1800,
+    "batch_size": 4096,
+    "lr": 0.001,
+    "min_lr": 1e-05,
+    "patience": 300,
+    "validation_every": 5,
+    "weight_decay": 0.0,
+    "cpu_threads": 2
+  },
+  "phase": "full"
+}

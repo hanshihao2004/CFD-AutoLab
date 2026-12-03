@@ -1,0 +1,16 @@
+{
+  "original_files_checked": 947,
+  "original_files_unchanged": true,
+  "tests": "9 passed",
+  "fullfield_rows": 10000,
+  "structured_shape": [
+    100,
+    100
+  ],
+  "finite": true,
+  "vorticity_interior_max_difference": 5.000266867227765e-11,
+  "trial_state": "completed",
+  "steady": true,
+  "final_time": 22.0,
+  "max_courant": 0.193902926587
+}

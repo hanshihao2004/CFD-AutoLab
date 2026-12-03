@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "pilot_figures": 6,
+  "full_figures": 13,
+  "pdf_pages": 19,
+  "selected_new_models": 4,
+  "final_benchmark_conditions": [
+    500,
+    700,
+    1200
+  ],
+  "final_comparison_models": [
+    "legacy_Re100",
+    "full_two",
+    "full_four",
+    "full_six"
+  ],
+  "zip_crc_verified": true,
+  "member_sha256_verified": true,
+  "archived_files": 717,
+  "archive_bytes": 133828794
+}

@@ -1,0 +1,23 @@
+{
+  "state": "selected",
+  "run": "full_two",
+  "config_sha256": "e06b7486df35b9236afec9941797059118eef4c6f5731241c830878b0667bcf0",
+  "model_sha256": "ac70215b1c053bf1f971d74c66580679e5e8f2605df3653c1caa005810dcd695",
+  "train_Re": [
+    100,
+    1000
+  ],
+  "validation_Re": [
+    300
+  ],
+  "best_epoch": 15,
+  "best_validation_loss": 0.16192376613616943,
+  "epochs_finished": 315,
+  "device": "AMD Radeon(TM) 880M Graphics",
+  "hip": "7.2.53211-e1a6bc5663",
+  "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+  "seed": 20261121,
+  "elapsed_seconds": 12.678807735443115,
+  "peak_gpu_allocated": 129582592,
+  "selected_without_benchmark": true
+}

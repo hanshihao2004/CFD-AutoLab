@@ -1,0 +1,16 @@
+{
+  "Re": 400,
+  "role": "train",
+  "samples": 10000,
+  "native_mesh": 200,
+  "native_samples": 40000,
+  "source": "automation/runs/expanded_gamg/Re400_N200/exports/fullfield.csv",
+  "source_sha256": "0a884d4728989f83105fa9a3a774e52459b96dd83ad0c7fce2460508dadcfc6c",
+  "pressure_native_mean_over_U2": -0.0360573094794383,
+  "pressure_interpolated_mean_removed": -2.4868995751603506e-18,
+  "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+  "npz_sha256": "89491add455f5e05d34bdf8d8e9471a12f87a5150408e69e22c1627e0ed06398",
+  "csv_sha256": "aacb28bddafe617f9acf4a2f7855d5d59e72d3975aaa0832b09d97e4892c7aaa",
+  "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+  "created_at": 1795233587.2620728
+}

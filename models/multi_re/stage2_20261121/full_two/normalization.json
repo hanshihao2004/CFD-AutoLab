@@ -1,0 +1,39 @@
+{
+  "fit_Re": [
+    100,
+    1000
+  ],
+  "model_sha256": "ac70215b1c053bf1f971d74c66580679e5e8f2605df3653c1caa005810dcd695",
+  "inputs": [
+    "x/L",
+    "y/L",
+    "log10Re"
+  ],
+  "outputs": [
+    "u/U",
+    "v/U",
+    "p_zero_mean/U2"
+  ],
+  "x_mean": [
+    0.5,
+    0.5,
+    2.5
+  ],
+  "x_std": [
+    0.2886607050895691,
+    0.2886607050895691,
+    0.5
+  ],
+  "y_mean": [
+    -6.830317579442635e-05,
+    -2.4891689463402145e-05,
+    1.538213982883402e-17
+  ],
+  "y_std": [
+    0.2148241251707077,
+    0.17988817393779755,
+    0.07333175837993622
+  ],
+  "forward": "X_standard=(X-x_mean)/x_std; Y_physical=network(X_standard)*y_std+y_mean",
+  "pressure": "Per-case zero-mean kinematic pressure; no reference pressure offset supplied to inference."
+}

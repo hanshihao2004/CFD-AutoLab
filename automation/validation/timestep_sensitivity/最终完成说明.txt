@@ -1,0 +1,55 @@
+CFD-AutoLab 图1至图15 完成说明（2026-11-20）
+
+本包含15张编号图，以及图10的主涡中心、涡量两个补充图，共17页、59个面板。
+所有图提供PDF、SVG、600dpi PNG和TIFF，附源CSV、配置、绘图脚本、SHA256与检查记录。
+方腔流U=1 m/s、L=1 m，nu=U*L/Re；原始数据、模型与基准算例保留。
+
+图号与内容
+1 Re100的50/100/200网格中心线；2 相邻网格速度差异场；3 四组现有网格差异柱状图。
+4 三种Re与Ghia中心线比较；5 统一色标速度场；6 流线；7 统一归一化有符号涡量。
+8 正负流函数等值线与主涡/次级候选；9 主涡中心随Re变化。
+10 原始、半、四分之一时间步的中心线；10b主涡位移；10c四分之一减原始步长的涡量差。
+11 原DNN全部训练/验证loss；12 固定模型直接迁移对比；13 u/v/p绝对误差；14 DNN与Ghia；15连续性及动量残差诊断。
+
+时间步研究结果
+两组Re分别使用200×200和300×300，组内完全相同网格及初始U/p/phi；每支继续松弛12 L/U。
+全部六支满足原稳态变化率判据，至少10 L/U后连续三次小于1e-5。时间边界容差1e-9仅处理浮点累计尾差，不放宽变化率阈值。
+Re=100：原始dt=0.00149925037481 s；四分之一对原始步长的全场速度L2差异=0.044474%，涡量L2差异=0.366368%；
+  垂直/水平中心线L2差异=0.000103117% / 0.000259936%；主涡中心位移/L=4.9923067e-07。
+Re=1000：原始dt=0.001 s；四分之一对原始步长的全场速度L2差异=0.0510982%，涡量L2差异=0.510152%；
+  垂直/水平中心线L2差异=0.00052928% / 0.000560432%；主涡中心位移/L=3.5481459e-07。
+
+方法边界
+时间步比较是稳态场重启后的敏感性检查，不证明从静止启动的瞬态精度；未拟合时间收敛阶数。壁角涡量对时间步和网格较敏感，不依据中心线接近就笼统宣布所有量独立。
+图3只展示已有四组网格差异，没有拟合收敛阶数、GCI或虚构误差棒。次级涡旋位置保持候选标记。
+Ghia基准采用固定社区转录表，未逐项核对原论文扫描件。Re400的v(x/L=.9063)仍展示，按疑点规则排除统计，该面板计16点，其余17点。
+AI使用原Re100两输入(x,y)模型，无Re输入、无重新训练。同坐标网络输出相同，图12—14衡量向Re400/1000直接迁移的表现。全场速度相对L2差异依次约5.67%、40.63%、57.98%。
+Re100比较参考是新精细稳态CFD，并非原随机测试集；误差也包含网格、近壁外推与参考时刻差异。压力比较各自去均值。
+图15在共同50×50网格用有限差分诊断Re100连续性和两分量稳态动量；两单元halo明确排除，2500点中2116点计入。它包含插值/差分误差，并非OpenFOAM原生代数残差或自动微分残差。
+所有图来自确定性模拟与固定模型，没有独立种子统计置信区间。PDF/SVG色场600dpi嵌入，文字和曲线可编辑。
+
+文件结构与重绘
+figures/priority6、cfd_supplement、timestep与ai_analysis分别保存脚本、全部图像、source_data和qa。
+archive内automation_code保存当前自动化引擎、干净模板、配置、基准及14项测试；study_results保存七个稳态工况的导出与状态；restart_inputs保存两组时间步初场及原生网格。
+archive内validation保存六组调度日志、计划、测试和完成审计。legacy_DNN_figures保存原有u/v/p三图的只读副本。
+旧优先六图目录中的阶段说明是当时快照，当前完成状态以本说明和goal_completion_audit.json为准。
+重绘环境：Python 3.10、numpy==2.2.6、matplotlib==3.10.9、PyMuPDF==1.28.2；自动化引擎另需PyYAML==6.0.3。无需Torch即可使用已导出的预测重绘。
+在各组目录执行python plot_priority6.py、python plot_remaining_cfd.py、python plot_timestep.py或python plot_ai_results.py。
+每个脚本读取组内source_data；重绘会更新该组生成图，需保留发布快照时请先复制该组到新目录。
+
+WSL现有项目命令
+cd /home/han123/CFD_AI/automation
+source /usr/lib/openfoam/openfoam2606/etc/bashrc
+.venv/bin/python verify_originals.py
+.venv/bin/python run_study.py --config config/expanded_gamg.yaml --resume
+.venv/bin/python summarize_study.py --config config/expanded_gamg.yaml
+.venv/bin/python validation/timestep_sensitivity/run_timestep_batch.py
+已完成同配置会跳过，不会覆盖旧工况；新参数需用新的study名。上述时间步批处理依赖已经准备好的组内相同初场，六份配置本身不包含这些初场。
+原Torch环境/home/han123/OpenFOAM/.venv仅供只读模型推断；现有推断脚本输出目录已存在时拒绝覆盖。
+默认串行、单核、低优先级，OpenFOAM子进程4 GiB地址空间上限；每工况4小时，90,000单元上限。
+
+完整性与检查
+原项目947文件逐一SHA256验证未改变，原模型SHA256与推断前一致。
+所有最终图通过源码、1.5pt面板对齐、5pt字形下限和PDF碰撞检查，并人工查看整图与各面板。
+source_data清单记录SHA256；最终包manifest.sha256.json对包内每个文件记录摘要。ZIP另校验CRC。
+本包不包含旧模型权重副本和全部求解时间目录；它们保留在WSL原位置。源CSV与初场快照足够审查图表及稳态重启比较。

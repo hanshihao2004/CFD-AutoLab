@@ -1,0 +1,30 @@
+[
+  {
+    "audit": "source",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig08_streamfunction_contours.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig08_streamfunction_contours.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig03_grid_difference_summary.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig03_grid_difference_summary.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig02_Re100_velocity_differences.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig02_Re100_velocity_differences.collision",
+    "exit_code": 0
+  }
+]

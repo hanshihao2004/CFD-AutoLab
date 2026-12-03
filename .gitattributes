@@ -1,0 +1,9 @@
+* -text
+*.py diff
+*.md diff
+*.json diff
+*.csv diff
+*.yaml diff
+*.yml diff
+*.txt diff
+*.sh diff

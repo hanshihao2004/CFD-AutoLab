@@ -1,0 +1,11 @@
+{
+  "models": {
+    "full_two": "ac70215b1c053bf1f971d74c66580679e5e8f2605df3653c1caa005810dcd695",
+    "full_four": "f66027c570374816ad37a95a5863986cb11deb72a5fe15c90fa4e04862359954",
+    "full_six": "b4546f39f2c46ac53b17a9628504e475e55ff4c0b5e4bb8839b5910e16c80d07",
+    "legacy_Re100": "1135804b966ddf4f866fe6641ba0c35af87d931e193d9aeab5d0b234d275e49d"
+  },
+  "sealed_at": 1795242140.723937,
+  "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+  "selection": "Re300 validation only; no benchmark-derived tuning"
+}

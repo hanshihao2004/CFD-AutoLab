@@ -1,0 +1,56 @@
+full_four epoch=1 train=0.892569 best_val=0.64378@1
+full_four epoch=25 train=0.0568233 best_val=0.0332654@25
+full_four epoch=50 train=0.0398539 best_val=0.0273151@40
+full_four epoch=75 train=0.0346576 best_val=0.0167955@70
+full_four epoch=100 train=0.0278251 best_val=0.0146138@95
+full_four epoch=125 train=0.0299687 best_val=0.0124113@105
+full_four epoch=150 train=0.0237283 best_val=0.0124113@105
+full_four epoch=175 train=0.0154183 best_val=0.0124113@105
+full_four epoch=200 train=0.0200987 best_val=0.00850528@180
+full_four epoch=225 train=0.0276334 best_val=0.00850528@180
+full_four epoch=250 train=0.0152587 best_val=0.00850528@180
+full_four epoch=275 train=0.0183084 best_val=0.00827049@275
+full_four epoch=300 train=0.0149437 best_val=0.00827049@275
+full_four epoch=325 train=0.0170973 best_val=0.00827049@275
+full_four epoch=350 train=0.0253152 best_val=0.00827049@275
+full_four epoch=375 train=0.0235059 best_val=0.00827049@275
+full_four epoch=400 train=0.010266 best_val=0.00827049@275
+full_four epoch=425 train=0.0154164 best_val=0.00827049@275
+full_four epoch=450 train=0.0126842 best_val=0.00827049@275
+full_four epoch=475 train=0.0184299 best_val=0.00566421@455
+full_four epoch=500 train=0.0115722 best_val=0.00566421@455
+full_four epoch=525 train=0.0249666 best_val=0.00566421@455
+full_four epoch=550 train=0.0207515 best_val=0.00566421@455
+full_four epoch=575 train=0.00823427 best_val=0.00566421@455
+full_four epoch=600 train=0.00725668 best_val=0.00566421@455
+full_four epoch=625 train=0.00633687 best_val=0.00566421@455
+full_four epoch=650 train=0.00774561 best_val=0.00566421@455
+full_four epoch=675 train=0.00629204 best_val=0.00566421@455
+full_four epoch=700 train=0.009674 best_val=0.00566421@455
+full_four epoch=725 train=0.00376976 best_val=0.00566421@455
+full_four epoch=750 train=0.00394703 best_val=0.00566421@455
+{
+  "state": "selected",
+  "run": "full_four",
+  "config_sha256": "36bc2a045dbe267cd6db1a43a066d6a8c9566ad7406b9f83cf7cf45558d36f7d",
+  "model_sha256": "f66027c570374816ad37a95a5863986cb11deb72a5fe15c90fa4e04862359954",
+  "train_Re": [
+    100,
+    400,
+    800,
+    1000
+  ],
+  "validation_Re": [
+    300
+  ],
+  "best_epoch": 455,
+  "best_validation_loss": 0.005664207506924868,
+  "epochs_finished": 755,
+  "device": "AMD Radeon(TM) 880M Graphics",
+  "hip": "7.2.53211-e1a6bc5663",
+  "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+  "seed": 20261121,
+  "elapsed_seconds": 64.81127309799194,
+  "peak_gpu_allocated": 130222592,
+  "selected_without_benchmark": true
+}

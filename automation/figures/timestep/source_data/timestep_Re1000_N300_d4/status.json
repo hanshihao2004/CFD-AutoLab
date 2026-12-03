@@ -1,0 +1,73 @@
+{
+  "state": "completed",
+  "Re": 1000,
+  "mesh": 300,
+  "config_sha256": "527dab0f1dd302f94343fd8ce8eb4b6b5e8a04c737e4e73cdc99897b1e14dc52",
+  "nu": 0.001,
+  "steady": true,
+  "consecutive": 3,
+  "history": [
+    {
+      "time": 1.0,
+      "relative_rate": 0.0005110389820904081
+    },
+    {
+      "time": 2.0,
+      "relative_rate": 7.0823564550973845e-06
+    },
+    {
+      "time": 3.0,
+      "relative_rate": 6.585724893853728e-06
+    },
+    {
+      "time": 4.0,
+      "relative_rate": 6.129403831130627e-06
+    },
+    {
+      "time": 5.000000000001,
+      "relative_rate": 5.722669395314399e-06
+    },
+    {
+      "time": 6.000000000002222,
+      "relative_rate": 5.367786209083885e-06
+    },
+    {
+      "time": 7.000000000003444,
+      "relative_rate": 5.028047722645208e-06
+    },
+    {
+      "time": 8.000000000004666,
+      "relative_rate": 4.694969136145395e-06
+    },
+    {
+      "time": 9.000000000002336,
+      "relative_rate": 4.38493899893202e-06
+    },
+    {
+      "time": 10.000000000000005,
+      "relative_rate": 4.092936083071603e-06
+    },
+    {
+      "time": 10.999999999997675,
+      "relative_rate": 3.8247210473735515e-06
+    },
+    {
+      "time": 11.999999999995344,
+      "relative_rate": 3.5812107040415914e-06
+    }
+  ],
+  "max_courant": 0.0732576604417,
+  "elapsed_seconds": 1531.543743667,
+  "initialization": {
+    "method": "identical-mesh steady restart",
+    "source": "runs/expanded_gamg/Re1000_N300",
+    "source_time": 41.99999999999602,
+    "source_field_sha256": {
+      "U": "278f292f72e62454d8bbfeb52edd6f10a9f8d460484a7b48b25f52cbe0080bb2",
+      "p": "77fc33efa7580b73593f3eacf3cd1a4915cc3b6f09609567bd96c6c6e05514cf",
+      "phi": "fca339708e1eea20fc5abb92435c53525494bb892f20cb9c94a30afdcc91a140"
+    },
+    "caution": "Steady-restart sensitivity, not transient-startup time-accuracy verification."
+  },
+  "final_time": 11.999999999995344
+}

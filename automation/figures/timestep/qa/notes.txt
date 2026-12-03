@@ -1,0 +1,1 @@
+Final complete figures and all eight panels inspected. All source/PDF font/collision checks return zero; every comparable panel group passes strict 1.5 pt alignment. Centre shifts use common vertical limits. No excluded time-step field cells, invented uncertainty or fitted order. Time-step curves overlap to plot resolution; explicit numerical L2 annotations retained.

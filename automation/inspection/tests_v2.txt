@@ -1,0 +1,18 @@
+test_ascii_fields_and_size_rejection (test_pipeline.PipelineTests) ... ok
+test_checkpoint_write_uses_restored_step_index (test_pipeline.PipelineTests) ... ok
+test_command_failure_and_timeout (test_pipeline.PipelineTests) ... ok
+test_config_rejects_resource_overflow_and_duplicates (test_pipeline.PipelineTests) ... ok
+test_courant_abort_and_normal_banner (test_pipeline.PipelineTests) ... ok
+test_discrete_poisson_manufactured_solution (test_pipeline.PipelineTests) ... ok
+test_even_mesh_midline_and_boundary_values (test_pipeline.PipelineTests) ... ok
+test_export_reordering_and_mesh_comparison (test_pipeline.PipelineTests) ... ok
+test_ghia_re100_anchor (test_pipeline.PipelineTests) ... ok
+test_grid_interpolation_is_exact_for_linear_field (test_pipeline.PipelineTests) ... ok
+test_lock_blocks_second_scheduler (test_pipeline.PipelineTests) ... ok
+test_nonconverged_case_stops_later_mesh (test_pipeline.PipelineTests) ... ok
+test_vorticity_reconstruction_second_order (test_pipeline.PipelineTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.788s
+
+OK

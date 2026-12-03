@@ -1,0 +1,24 @@
+{
+  "backend": "Python matplotlib; existing project plotting backend",
+  "archetype": "Quantitative grids",
+  "scientific_question": "How does a Reynolds-conditioned MLP interpolate and extrapolate relative to independent steady OpenFOAM references?",
+  "claim_scope": "Observed errors from one fixed training seed, using validation-only selected models. Report poor performance as measured; do not assume success in advance.",
+  "split": "Train100/200/400/600/800/1000; validation300; final benchmark500/700/1200. Pilot500 is outside pilot training range100..400.",
+  "panels": {
+    "fields_Re": "Rows speed and zero-mean kinematic pressure; columns CFD and multi-Re DNN; matched geometry and common colour scales within row.",
+    "absolute_errors": "Rows u,v,p; columns benchmark Re. Same error scale within each component row, all10000 common sample points, no clipping.",
+    "profiles": "Rows vertical u(y), horizontal v(x); columns benchmark Re; CFD, selected multi-Re model and original Re100-only model; wall network values retained.",
+    "circulation_Re": "Rows streamlines and signed FD vorticity; columns CFD and DNN; identical integration settings and matched derivative stencil.",
+    "continuity": "Rows CFD and DNN; columns Re; same signed FD residual scale across all panels. Fixed two-cell halo:10000->9216 points.",
+    "loss": "Training and Re300-validation MSE for all train-count settings. Raw epochs retained; no smoothing or fabricated confidence intervals.",
+    "generalisation_errors": "Grouped u,v,p benchmark errors comparing legacy/two/four/six training Re models, with interpolation/extrapolation explicitly labelled.",
+    "training_count": "Benchmark error versus two/four/six training conditions; fixed nested sets; lines guide the eye only, single seed.",
+    "Re100_baseline": "Rows speed and pressure; columns CFD, original Re100 DNN and multi-Re DNN; identify resolution/training-protocol differences."
+  },
+  "normalization": "Only train-condition scalers. Each pressure field zero-mean independently; no reference-derived correction to velocity.",
+  "sampling": "Common uniform100x100 bilinear sampling for equal condition weight and matched FD; native-grid metrics additionally retained. All original CFD cells remain on disk.",
+  "uncertainty": "One declared seed20261121 per new model; no estimated seed variance, error bars, significance claims or causal isolation of Reynolds and viscosity.",
+  "interpretation": "At fixed U,L, nu=1/Re, so Reynolds and viscosity effects are coupled. Derivative diagnostics include interpolation/FD error and are not OpenFOAM algebraic residuals.",
+  "export": "PDF/SVG editable text, embedded600dpi raster colour meshes; PNG/TIFF600dpi; sans-serif8pt nominal, minimum rendered glyph5pt; no named journal claim.",
+  "QA": "Strict1.5pt panel alignment, source preflight, final PDF text/collision checks, full-figure and per-panel manual inspection."
+}

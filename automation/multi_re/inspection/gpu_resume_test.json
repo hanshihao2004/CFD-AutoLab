@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "device": "AMD Radeon(TM) 880M Graphics",
+  "torch": "2.9.1+rocm7.2.1.gitff65f5bc",
+  "hip": "7.2.53211-e1a6bc5663",
+  "checkpoint_weights_only_cpu_load": true,
+  "optimizer_device_migration": true,
+  "gpu_shuffle_sequence_restored": true,
+  "max_parameter_difference_continuous_vs_resumed": 0.0,
+  "data": "First512 actual training samples from Re100; functional test only, not a new scientific model or held-out evaluation."
+}

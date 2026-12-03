@@ -1,0 +1,16 @@
+{
+  "Re": 300,
+  "role": "validation",
+  "samples": 10000,
+  "native_mesh": 200,
+  "native_samples": 40000,
+  "source": "automation/runs/multi_re_pilot_v1/Re300_N200/exports/fullfield.csv",
+  "source_sha256": "4b3b2cec4b5f9eaaa947362dd47bd8e3a426bf8e2ab90d782808731081f47a5d",
+  "pressure_native_mean_over_U2": -0.03232514517700164,
+  "pressure_interpolated_mean_removed": -4.618527782440651e-18,
+  "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+  "npz_sha256": "f8f5a267767fd4f34ad352cf9c08f693f8b70173075a8e42b95116bb62ec9664",
+  "csv_sha256": "f542c72c718706118e2db73cc989fc39dcc805166728d6af652aa942f1266bdf",
+  "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+  "created_at": 1795233756.6458323
+}

@@ -1,0 +1,55 @@
+{
+  "fig10": {
+    "backend": "Python matplotlib",
+    "question": "How sensitive is the relaxed steady cavity solution to time-step reduction?",
+    "evidence": "Two Reynolds groups with three actual time steps, identical initial U/p/phi and mesh within each group; common final relaxation duration 12 L/U.",
+    "statistics": "Deterministic comparisons, no statistical error bars or fitted temporal order.",
+    "limitation": "Steady-restart sensitivity only; no claim of transient-startup accuracy or formal temporal convergence order.",
+    "export": "PDF and SVG with editable text; PNG and TIFF at 600 dpi; colour meshes embedded at 600 dpi.",
+    "typography": "Sans serif; 8 pt nominal, all PDF glyphs >= 5 pt.",
+    "qa": "Strict 1.5 pt rendered panel alignment, source audit, PDF glyph and collision audits; manual complete-figure and per-panel review.",
+    "archetype": "2x2 centreline comparison",
+    "panels": [
+      "Re100 vertical",
+      "Re1000 vertical",
+      "Re100 horizontal",
+      "Re1000 horizontal"
+    ],
+    "inference": "Test whether centreline velocity is visibly altered at the three time steps.",
+    "transformation": "Wall endpoints retained; identical row axes; all exported centreline points; annotated quarter versus original L2."
+  },
+  "fig10b": {
+    "backend": "Python matplotlib",
+    "question": "How sensitive is the relaxed steady cavity solution to time-step reduction?",
+    "evidence": "Two Reynolds groups with three actual time steps, identical initial U/p/phi and mesh within each group; common final relaxation duration 12 L/U.",
+    "statistics": "Deterministic comparisons, no statistical error bars or fitted temporal order.",
+    "limitation": "Steady-restart sensitivity only; no claim of transient-startup accuracy or formal temporal convergence order.",
+    "export": "PDF and SVG with editable text; PNG and TIFF at 600 dpi; colour meshes embedded at 600 dpi.",
+    "typography": "Sans serif; 8 pt nominal, all PDF glyphs >= 5 pt.",
+    "qa": "Strict 1.5 pt rendered panel alignment, source audit, PDF glyph and collision audits; manual complete-figure and per-panel review.",
+    "archetype": "Paired coordinate-shift comparison",
+    "panels": [
+      "Re100 primary centre shift",
+      "Re1000 primary centre shift"
+    ],
+    "inference": "Quantify changes hidden by near-overlapping velocity curves.",
+    "transformation": "Primary x/y minus original-step estimate, divided by L, multiplied by 1e6; connecting lines are guides, not fits."
+  },
+  "fig10c": {
+    "backend": "Python matplotlib",
+    "question": "How sensitive is the relaxed steady cavity solution to time-step reduction?",
+    "evidence": "Two Reynolds groups with three actual time steps, identical initial U/p/phi and mesh within each group; common final relaxation duration 12 L/U.",
+    "statistics": "Deterministic comparisons, no statistical error bars or fitted temporal order.",
+    "limitation": "Steady-restart sensitivity only; no claim of transient-startup accuracy or formal temporal convergence order.",
+    "export": "PDF and SVG with editable text; PNG and TIFF at 600 dpi; colour meshes embedded at 600 dpi.",
+    "typography": "Sans serif; 8 pt nominal, all PDF glyphs >= 5 pt.",
+    "qa": "Strict 1.5 pt rendered panel alignment, source audit, PDF glyph and collision audits; manual complete-figure and per-panel review.",
+    "archetype": "Paired spatial diagnostic",
+    "panels": [
+      "Re100 signed vorticity difference",
+      "Re1000 signed vorticity difference"
+    ],
+    "inference": "Locate time-step sensitivity in the full field, including wall corners.",
+    "transformation": "Quarter-minus-original signed omega_z L/U; common symmetric logarithmic scale, linear threshold 1e-7; no clipping or discarded cells."
+  }
+}

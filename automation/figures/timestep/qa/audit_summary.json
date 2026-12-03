@@ -1,0 +1,30 @@
+[
+  {
+    "audit": "source",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig10_timestep_centrelines.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig10_timestep_centrelines.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig10b_timestep_primary_centre_shifts.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig10b_timestep_primary_centre_shifts.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig10c_timestep_vorticity_differences.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fig10c_timestep_vorticity_differences.collision",
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "pdf": "/home/han123/CFD_AI/automation/figures/priority6/优先六张图汇总.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 6,
+  "visible_text_box_count": 257,
+  "text_trace_count": 263,
+  "stroke_path_count": 1284,
+  "filled_region_count": 477,
+  "image_region_count": 8,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": []
+}

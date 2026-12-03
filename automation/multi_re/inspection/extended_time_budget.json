@@ -1,0 +1,6 @@
+{
+  "max_convective_time": 180,
+  "per_case_wall_seconds": 14400,
+  "steady_gate_unchanged": true,
+  "reason": "Existing Re1000 N200 required 92 convective times. Higher-Re new cases need enough maximum relaxation budget; actual stop still requires unchanged steady criterion."
+}

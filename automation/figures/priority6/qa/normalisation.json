@@ -1,0 +1,18 @@
+{
+  "U": 1,
+  "L": 1,
+  "speed_range": [
+    0,
+    1
+  ],
+  "vorticity_symmetric_bound": 264.150954528,
+  "vorticity_symlog_linear_threshold": 1,
+  "field_grids": {
+    "100": 200,
+    "400": 200,
+    "1000": 300
+  },
+  "source_rows_used": 170000,
+  "replicates": "one deterministic steady solution per configuration; no statistical error bars",
+  "source_hashes_checked": true
+}

@@ -1,0 +1,111 @@
+{
+  "state": "completed",
+  "Re": 100,
+  "mesh": 50,
+  "config_sha256": "0fd555cec8b5ba4488fae7f310149780a634344ccd4d2fb2c1c078b68d1fe048",
+  "nu": 0.01,
+  "steady": true,
+  "consecutive": 3,
+  "history": [
+    {
+      "time": 1.0,
+      "relative_rate": 1.0
+    },
+    {
+      "time": 2.0,
+      "relative_rate": 0.18801665907767
+    },
+    {
+      "time": 3.0,
+      "relative_rate": 0.09265170773630473
+    },
+    {
+      "time": 4.0,
+      "relative_rate": 0.05217235982482037
+    },
+    {
+      "time": 5.0,
+      "relative_rate": 0.03048317165588301
+    },
+    {
+      "time": 6.0,
+      "relative_rate": 0.017889038163704695
+    },
+    {
+      "time": 7.0,
+      "relative_rate": 0.010472776538555814
+    },
+    {
+      "time": 8.0,
+      "relative_rate": 0.006116024233288034
+    },
+    {
+      "time": 9.0,
+      "relative_rate": 0.0035661890727042445
+    },
+    {
+      "time": 10.0,
+      "relative_rate": 0.0020776638728192283
+    },
+    {
+      "time": 11.0,
+      "relative_rate": 0.0012099588260695794
+    },
+    {
+      "time": 12.0,
+      "relative_rate": 0.0007045122531978925
+    },
+    {
+      "time": 13.0,
+      "relative_rate": 0.00041018188275400625
+    },
+    {
+      "time": 14.0,
+      "relative_rate": 0.00023881104903314488
+    },
+    {
+      "time": 15.0,
+      "relative_rate": 0.00013903585331377337
+    },
+    {
+      "time": 16.0,
+      "relative_rate": 8.093519590182029e-05
+    },
+    {
+      "time": 17.0,
+      "relative_rate": 4.712579279489783e-05
+    },
+    {
+      "time": 18.0,
+      "relative_rate": 2.7440005441011433e-05
+    },
+    {
+      "time": 19.0,
+      "relative_rate": 1.5977515920417986e-05
+    },
+    {
+      "time": 20.0,
+      "relative_rate": 9.303236322941961e-06
+    },
+    {
+      "time": 21.0,
+      "relative_rate": 5.41699569648976e-06
+    },
+    {
+      "time": 22.0,
+      "relative_rate": 3.1541521913364437e-06
+    }
+  ],
+  "max_courant": 0.0938700918984,
+  "elapsed_seconds": 29.950923998003418,
+  "final_time": 22.0,
+  "reused_from": "runs/expanded/Re100_N50",
+  "reuse_reason": "Same geometry, physical parameters, time step and steady criteria; pressure algorithm changes only on unfinished cases, at identical final tolerance 1e-9.",
+  "numerics_history": [
+    {
+      "until_time": 22.0,
+      "pressure_solver": "PCG",
+      "tolerance": 1e-09
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "phase": "pilot",
+  "benchmark_Re": [
+    500
+  ],
+  "model": "pilot_three",
+  "source_hashes": {
+    "automation/multi_re/protocol.json": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+    "automation/multi_re/figure_contracts.json": "e162cb5234b0cecaa4ccfc0ff9584cedd83bcf4a8f7e1b8bcd817f3e3ed1b87c",
+    "results/multi_re/stage2_20261121/comparison/pilot_metrics.csv": "334d83ef54e7f58a2bd224536e5544ee5adf390b98380e88d79262d34c8f3a15",
+    "results/multi_re/stage2_20261121/comparison/pilot_continuity.csv": "4e8297b57b877bcf5f31da5e4ad09c8ffb35c9bc4408e554b53b00eb4a7ed68d",
+    "results/multi_re/stage2_20261121/comparison/pilot_model_seal.json": "6ce97c787f3134363682d3afc9ad86356a1bf2dc97c3365f681a2b6b1a220d1a",
+    "results/multi_re/stage2_20261121/comparison/pilot/pilot_three/Re100/comparison.csv": "36083cf635c506ea45c4c2b81dfbb1f0eb642cd63ac554339be5d1b5682ddf9d",
+    "results/multi_re/stage2_20261121/comparison/pilot/pilot_three/Re100/evaluation.json": "69fb84ed0f897ef11d8f54cc4e87468bb8f6904c5a8258bdd44d48ab884c350d",
+    "results/multi_re/stage2_20261121/extrapolation/pilot/pilot_three/Re500/comparison.csv": "a6a3867c890b6d5b5c4f1b61299d0c49b0be6f82ffdaa30e475f6ca838c33611",
+    "results/multi_re/stage2_20261121/extrapolation/pilot/pilot_three/Re500/evaluation.json": "20ecb47f87260a036b57b4a82b24655cf69322a579365e51e75ce917e22227aa",
+    "results/multi_re/stage2_20261121/extrapolation/pilot/pilot_three/Re500/vertical_centerline.csv": "9eb4c04ce10f0871ecdd82b47a3dd9ad01dc390af59e32d307039b5749084e5f",
+    "results/multi_re/stage2_20261121/extrapolation/pilot/legacy_Re100/Re500/vertical_centerline.csv": "22f19b6f9f1c5c848043235d6d14b177a1eda379712003149c6c40eed0289d25",
+    "results/multi_re/stage2_20261121/extrapolation/pilot/pilot_three/Re500/horizontal_centerline.csv": "a3471610f8184fd6284f766b05d63c6bf1d8a3eba5faafb423064168794c96d5",
+    "results/multi_re/stage2_20261121/extrapolation/pilot/legacy_Re100/Re500/horizontal_centerline.csv": "44ef2ae623e758eb5d90fe17ce69777951bc14f1068ad9fb5ed9439baf901121",
+    "results/multi_re/stage2_20261121/training/pilot_three/history.csv": "ee06a97f86824059b53ce9bbf51cfdc64ea9233074ba07fed411a3f5d61d7395"
+  },
+  "all_common_samples": 10000,
+  "derivative_samples": 9216,
+  "sampling": "Declared common100x100 interpolation; native grids retained and evaluated separately",
+  "uncertainty": "One fixed seed, no error bars; connecting lines guide eye only",
+  "pressure": "Independently zero-mean",
+  "residuals": "Finite-difference diagnostics, not native solver residuals",
+  "no_data_clipping": true
+}

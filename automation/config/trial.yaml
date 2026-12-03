@@ -1,0 +1,20 @@
+study: trial_Re100
+fluid: {U: 1.0, L: 1.0, thickness: 0.1}
+experiments:
+  - {Re: 100, meshes: [100]}
+solver:
+  max_time: 30.0
+  checkpoint_interval: 1.0
+  delta_t_max: 0.002
+  target_co: 0.3
+  abort_co: 0.8
+steady:
+  min_time: 10.0
+  relative_rate: 0.00001
+  consecutive: 3
+resources:
+  threads: 1
+  memory_mb: 4096
+  wall_seconds: 3600
+  max_cells: 90000
+  min_free_gb: 2

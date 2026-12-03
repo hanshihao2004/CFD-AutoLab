@@ -1,0 +1,10 @@
+{
+  "state": "completed_and_manually_reviewed",
+  "started_at": 1795232974.6922593,
+  "previous_errors": [
+    "pilot_figure_QA exited 1; inspect /home/han123/CFD_AI/results/multi_re/stage2_20261121/logs/pilot_figure_QA.log"
+  ],
+  "finished_at": 1795234823.3244889,
+  "figure_QA_resolved": true,
+  "independent_evaluation_passed": true
+}

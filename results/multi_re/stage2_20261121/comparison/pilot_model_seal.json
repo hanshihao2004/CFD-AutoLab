@@ -1,0 +1,9 @@
+{
+  "models": {
+    "pilot_three": "ae8a1b4dff2fa12a78511d46bd124b8778eeeac65bf181855f40205628e59abb",
+    "legacy_Re100": "1135804b966ddf4f866fe6641ba0c35af87d931e193d9aeab5d0b234d275e49d"
+  },
+  "sealed_at": 1795234648.2906568,
+  "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+  "selection": "Re300 validation only; no benchmark-derived tuning"
+}

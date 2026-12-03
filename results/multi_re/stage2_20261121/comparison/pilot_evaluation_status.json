@@ -1,0 +1,22 @@
+{
+  "state": "completed",
+  "models": [
+    "pilot_three",
+    "legacy_Re100"
+  ],
+  "Re": [
+    100,
+    500
+  ],
+  "rows": 16,
+  "model_seal": {
+    "pilot_three": "ae8a1b4dff2fa12a78511d46bd124b8778eeeac65bf181855f40205628e59abb",
+    "legacy_Re100": "1135804b966ddf4f866fe6641ba0c35af87d931e193d9aeab5d0b234d275e49d"
+  },
+  "tables_sha256": {
+    "comparison/pilot_metrics.csv": "334d83ef54e7f58a2bd224536e5544ee5adf390b98380e88d79262d34c8f3a15",
+    "comparison/pilot_continuity.csv": "4e8297b57b877bcf5f31da5e4ad09c8ffb35c9bc4408e554b53b00eb4a7ed68d",
+    "comparison/pilot_group_summary.csv": "0977fb2c86314b02fbd1374a3adbbfa7d2a3ea148ea0573fb1487f3c360f25e4",
+    "extrapolation/pilot_metrics.csv": "e057ddebac76dfdca31c2eb7fbe909526810b37afaf3bba52822241763a1b470"
+  }
+}

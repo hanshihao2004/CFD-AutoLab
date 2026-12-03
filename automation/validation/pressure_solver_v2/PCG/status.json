@@ -1,0 +1,19 @@
+{
+  "state": "interrupted",
+  "Re": 100,
+  "mesh": 200,
+  "config_sha256": "ff43d0925234012dbaaabe4c18a106a68b58ebb7d5822a641f22a500a8baa916",
+  "nu": 0.01,
+  "steady": false,
+  "consecutive": 0,
+  "history": [
+    {
+      "time": 0.999999999998,
+      "relative_rate": 1.000000000002
+    }
+  ],
+  "max_courant": 0.29387744012,
+  "elapsed_seconds": 307.4255888409971,
+  "final_time": 0.999999999998,
+  "error": ""
+}

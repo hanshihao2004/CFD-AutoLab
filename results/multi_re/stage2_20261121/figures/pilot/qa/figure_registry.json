@@ -1,0 +1,38 @@
+[
+  {
+    "figure": "fields_Re500",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 137.16
+  },
+  {
+    "figure": "absolute_errors",
+    "panels": 3,
+    "width_mm": 88.89999999999999,
+    "height_mm": 180.33999999999997
+  },
+  {
+    "figure": "centreline_comparison",
+    "panels": 2,
+    "width_mm": 182.88,
+    "height_mm": 129.54
+  },
+  {
+    "figure": "circulation_Re500",
+    "panels": 4,
+    "width_mm": 182.88,
+    "height_mm": 142.23999999999998
+  },
+  {
+    "figure": "continuity_residuals",
+    "panels": 2,
+    "width_mm": 88.89999999999999,
+    "height_mm": 137.16
+  },
+  {
+    "figure": "training_validation_loss",
+    "panels": 2,
+    "width_mm": 182.88,
+    "height_mm": 86.36
+  }
+]

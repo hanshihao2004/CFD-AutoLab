@@ -1,0 +1,14 @@
+{
+  "torch": "2.9.1+rocm7.2.1.gitff65f5bc",
+  "hip": "7.2.53211-e1a6bc5663",
+  "available": true,
+  "device": "AMD Radeon(TM) 880M Graphics",
+  "device_count": 1,
+  "forward_max_absolute_cpu_gpu_difference": 2.384185791015625e-07,
+  "forward_backward_adam_steps": 50,
+  "seconds": 2.6326820850372314,
+  "final_loss": 6.878930435050279e-05,
+  "max_gpu_allocated_bytes": 128353792,
+  "configuration": "HSA_ENABLE_DXG_DETECTION=1; LD_LIBRARY_PATH=/opt/rocm/lib:/usr/lib/wsl/lib; process-only, no installation changes",
+  "source": "https://github.com/ROCm/librocdxg"
+}

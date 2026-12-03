@@ -1,0 +1,9 @@
+{
+  "no_order_fit": true,
+  "no_statistical_errorbars": true,
+  "vorticity_shared_symlog_threshold": 1e-07,
+  "vorticity_shared_absolute_bound": 4.965344711,
+  "initial_states_verified_identical_within_Re": true,
+  "equal_restart_duration_verified": true,
+  "limitation": "Steady-restart sensitivity, not transient-startup accuracy verification"
+}

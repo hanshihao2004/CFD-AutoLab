@@ -1,0 +1,1437 @@
+{
+  "complete": true,
+  "requirements": [
+    {
+      "requirement": "Entry prepare_multi_re",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/scripts/prepare_multi_re.py"
+    },
+    {
+      "requirement": "Entry train_multi_re",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/scripts/train_multi_re.py"
+    },
+    {
+      "requirement": "Entry benchmark_multi_re",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/scripts/benchmark_multi_re.py"
+    },
+    {
+      "requirement": "Entry evaluate_multi_re",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/scripts/evaluate_multi_re.py"
+    },
+    {
+      "requirement": "Entry plot_multi_re",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/scripts/plot_multi_re.py"
+    },
+    {
+      "requirement": "Frozen complete configuration and README",
+      "passed": true,
+      "evidence": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9"
+    },
+    {
+      "requirement": "Independent steady CFD reference Re100",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/expanded_gamg/Re100_N200",
+        "state": "completed",
+        "mesh": 200,
+        "time": 21.99999999995787
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re100, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 100,
+        "role": "train",
+        "samples": 10000,
+        "native_mesh": 200,
+        "native_samples": 40000,
+        "source": "automation/runs/expanded_gamg/Re100_N200/exports/fullfield.csv",
+        "source_sha256": "e7a8f889614743758b82b9704a8d7cadf3728035daabab8af686bd93126f2e0b",
+        "pressure_native_mean_over_U2": -0.01642240082780479,
+        "pressure_interpolated_mean_removed": -5.684341886080802e-18,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "89205f00ba413463816cfba6fcab617dccfc24f2d89d03faf7bcc6f0568d8511",
+        "csv_sha256": "da2f3d1c6dbe6e8b99a1c36d796688be2b93027b3a1dca24c08f7a05e298acaf",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795232648.7248056
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re200",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/multi_re_pilot_v1/Re200_N200",
+        "state": "completed",
+        "mesh": 200,
+        "time": 16.99999999996755
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re200, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 200,
+        "role": "train",
+        "samples": 10000,
+        "native_mesh": 200,
+        "native_samples": 40000,
+        "source": "automation/runs/multi_re_pilot_v1/Re200_N200/exports/fullfield.csv",
+        "source_sha256": "118b34b6e62bfc0020e9da62abc43c6d1d99edaff78d6dc6570ce21903838a3c",
+        "pressure_native_mean_over_U2": -0.026381255844355012,
+        "pressure_interpolated_mean_removed": -3.552713678800501e-18,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "55eb41f78a92d17253c97762c8f4c3e01b0b7c04fca1b43434639037ee287a87",
+        "csv_sha256": "b7431a7f8a1c7d1837694cf1328eff225819e56ce8f532cc75586c78e7b70eb7",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795233586.910868
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re300",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/multi_re_pilot_v1/Re300_N200",
+        "state": "completed",
+        "mesh": 200,
+        "time": 21.99999999995787
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re300, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 300,
+        "role": "validation",
+        "samples": 10000,
+        "native_mesh": 200,
+        "native_samples": 40000,
+        "source": "automation/runs/multi_re_pilot_v1/Re300_N200/exports/fullfield.csv",
+        "source_sha256": "4b3b2cec4b5f9eaaa947362dd47bd8e3a426bf8e2ab90d782808731081f47a5d",
+        "pressure_native_mean_over_U2": -0.03232514517700164,
+        "pressure_interpolated_mean_removed": -4.618527782440651e-18,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "f8f5a267767fd4f34ad352cf9c08f693f8b70173075a8e42b95116bb62ec9664",
+        "csv_sha256": "f542c72c718706118e2db73cc989fc39dcc805166728d6af652aa942f1266bdf",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795233756.6458323
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re400",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/expanded_gamg/Re400_N200",
+        "state": "completed",
+        "mesh": 200,
+        "time": 26.999999999948187
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re400, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 400,
+        "role": "train",
+        "samples": 10000,
+        "native_mesh": 200,
+        "native_samples": 40000,
+        "source": "automation/runs/expanded_gamg/Re400_N200/exports/fullfield.csv",
+        "source_sha256": "0a884d4728989f83105fa9a3a774e52459b96dd83ad0c7fce2460508dadcfc6c",
+        "pressure_native_mean_over_U2": -0.0360573094794383,
+        "pressure_interpolated_mean_removed": -2.4868995751603506e-18,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "89491add455f5e05d34bdf8d8e9471a12f87a5150408e69e22c1627e0ed06398",
+        "csv_sha256": "aacb28bddafe617f9acf4a2f7855d5d59e72d3975aaa0832b09d97e4892c7aaa",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795233587.2620728
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re500",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/multi_re_pilot_v1/Re500_N200",
+        "state": "completed",
+        "mesh": 200,
+        "time": 31.999999999938506
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re500, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 500,
+        "role": "interpolation",
+        "samples": 10000,
+        "native_mesh": 200,
+        "native_samples": 40000,
+        "source": "automation/runs/multi_re_pilot_v1/Re500_N200/exports/fullfield.csv",
+        "source_sha256": "0d290c195755ced34bfc0372f036c06827a9e9f61c37d1c96724f3692f752fd0",
+        "pressure_native_mean_over_U2": -0.03861117087833447,
+        "pressure_interpolated_mean_removed": -4.263256414560601e-18,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "bfbfe182e0ac121647fdbbd85210e28d5c614edfae3c88f9da5f694a08101b13",
+        "csv_sha256": "dd781dc43aa06861db70b9114a0058a797d8d0bfc20c6187963750e77f3e7ba1",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795234650.647464
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re600",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/multi_re_extended_v1/Re600_N300",
+        "state": "completed",
+        "mesh": 300,
+        "time": 40.00000000000068
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re600, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 600,
+        "role": "train",
+        "samples": 10000,
+        "native_mesh": 300,
+        "native_samples": 90000,
+        "source": "automation/runs/multi_re_extended_v1/Re600_N300/exports/fullfield.csv",
+        "source_sha256": "1e892d19b5da8fbc55e14ea36a835077e523d432bbf55bce21b29778ac3e205e",
+        "pressure_native_mean_over_U2": -0.04061998257209915,
+        "pressure_interpolated_mean_removed": -2.451412112748841e-06,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "2f5fc3de223a97cd6139e879abd2a6a6c3277061f2898bf86bd475d5b63f6044",
+        "csv_sha256": "c699db48df1e5a3ae8d4136ca21e4d45584f6c7fbf63351adf392d7f62790dfc",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795237857.1174402
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re700",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/multi_re_extended_v1/Re700_N300",
+        "state": "completed",
+        "mesh": 300,
+        "time": 46.99999999998437
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re700, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 700,
+        "role": "interpolation",
+        "samples": 10000,
+        "native_mesh": 300,
+        "native_samples": 90000,
+        "source": "automation/runs/multi_re_extended_v1/Re700_N300/exports/fullfield.csv",
+        "source_sha256": "bed7369dd262625bfaefe8c39b592426a3fb088c6b1d4a803924926249c8ea4d",
+        "pressure_native_mean_over_U2": -0.04203923017863185,
+        "pressure_interpolated_mean_removed": -2.4419427655388403e-06,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "f37d9f30253c5469c64660a6f7ef2fad6feeb96c53c5cc28a6f2efa2e0ae60de",
+        "csv_sha256": "6ccce04806921395c4f9b840ddc4f449c5679b512db173dd4a0b87cf09c6f513",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795245426.3477843
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re800",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/multi_re_extended_v1/Re800_N300",
+        "state": "completed",
+        "mesh": 300,
+        "time": 53.999999999968054
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re800, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 800,
+        "role": "train",
+        "samples": 10000,
+        "native_mesh": 300,
+        "native_samples": 90000,
+        "source": "automation/runs/multi_re_extended_v1/Re800_N300/exports/fullfield.csv",
+        "source_sha256": "f23db06a1146c4fc9bf6f13ed2150674d02eeed2157a248c29cf1be60a2091e8",
+        "pressure_native_mean_over_U2": -0.04314713199888758,
+        "pressure_interpolated_mean_removed": -2.4407101304454672e-06,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "77d0c8df026a027ce79a76a7211102e8c90b57b5caccc823286c64d06827c673",
+        "csv_sha256": "156c6d395821802ed5224f9b6040817376be46260094c73d8180084a3a91c4c0",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795241786.3943825
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re1000",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/expanded_gamg/Re1000_N300",
+        "state": "completed",
+        "mesh": 300,
+        "time": 41.99999999999602
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re1000, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 1000,
+        "role": "train",
+        "samples": 10000,
+        "native_mesh": 300,
+        "native_samples": 90000,
+        "source": "automation/runs/expanded_gamg/Re1000_N300/exports/fullfield.csv",
+        "source_sha256": "2f7e5e5e9003ba0f44e7b0ab28470f165b785461f59fee0c466f14c31573d0dd",
+        "pressure_native_mean_over_U2": -0.04475622336943615,
+        "pressure_interpolated_mean_removed": -2.4471847649635947e-06,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "6cb42cc3da34b2444b54ef4b0e6e848fe8fc2bbdf958aea91dceccdef523b6ba",
+        "csv_sha256": "bd0e274aa6db07468d0775282ecd28ddcc09d1bbe9e124e36bb5e24eb3aa33c8",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795234852.3172514
+      }
+    },
+    {
+      "requirement": "Independent steady CFD reference Re1200",
+      "passed": true,
+      "evidence": {
+        "case": "/home/han123/CFD_AI/automation/runs/multi_re_extended_v1/Re1200_N300",
+        "state": "completed",
+        "mesh": 300,
+        "time": 83.00000000003547
+      }
+    },
+    {
+      "requirement": "Balanced dataset Re1200, pressure and provenance",
+      "passed": true,
+      "evidence": {
+        "Re": 1200,
+        "role": "extrapolation",
+        "samples": 10000,
+        "native_mesh": 300,
+        "native_samples": 90000,
+        "source": "automation/runs/multi_re_extended_v1/Re1200_N300/exports/fullfield.csv",
+        "source_sha256": "917e2dac24c825924f3070959137527cd45a984f0be012bc8822b80154025985",
+        "pressure_native_mean_over_U2": -0.045858642656665484,
+        "pressure_interpolated_mean_removed": -2.45967478767426e-06,
+        "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+        "npz_sha256": "0091d175c14e8d559374051a554a463dc9c1a1a1e291f9fede961d4c5850a75b",
+        "csv_sha256": "b67cdaeece41655806491b1d2413b37a0b1d54490f5620f21ef983f24d69145b",
+        "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+        "created_at": 1795251326.0537782
+      }
+    },
+    {
+      "requirement": "pilot benchmark/evaluation with no omitted cases",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/comparison/pilot_verification.json"
+    },
+    {
+      "requirement": "pilot interpolation/extrapolation classification",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/comparison/pilot_metrics.csv"
+    },
+    {
+      "requirement": "pilot separately exported extrapolation results",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/extrapolation/pilot_metrics.csv"
+    },
+    {
+      "requirement": "pilot per-condition group summaries",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/comparison/pilot_group_summary.csv"
+    },
+    {
+      "requirement": "pilot train-only scalers and validation-only selection",
+      "passed": true,
+      "evidence": [
+        {
+          "run": "pilot_three",
+          "normalization_train_only_verified": true,
+          "selected_epoch_is_validation_minimum": true,
+          "Re100_1000_max_prediction_difference": 0.1260523945093155
+        }
+      ]
+    },
+    {
+      "requirement": "pilot complete requested figure groups",
+      "passed": true,
+      "evidence": [
+        {
+          "figure": "fields_Re500",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 137.16
+        },
+        {
+          "figure": "absolute_errors",
+          "panels": 3,
+          "width_mm": 88.89999999999999,
+          "height_mm": 180.33999999999997
+        },
+        {
+          "figure": "centreline_comparison",
+          "panels": 2,
+          "width_mm": 182.88,
+          "height_mm": 129.54
+        },
+        {
+          "figure": "circulation_Re500",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 142.23999999999998
+        },
+        {
+          "figure": "continuity_residuals",
+          "panels": 2,
+          "width_mm": 88.89999999999999,
+          "height_mm": 137.16
+        },
+        {
+          "figure": "training_validation_loss",
+          "panels": 2,
+          "width_mm": 182.88,
+          "height_mm": 86.36
+        }
+      ]
+    },
+    {
+      "requirement": "pilot final source/PDF audits",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/qa/audit_summary.json"
+    },
+    {
+      "requirement": "pilot all panels manually reviewed",
+      "passed": true,
+      "evidence": {
+        "passed": true,
+        "panels_reviewed": 17,
+        "reviews": [
+          {
+            "figure": "fields_Re500",
+            "panel": "a",
+            "passed": true,
+            "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+            "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+          },
+          {
+            "figure": "fields_Re500",
+            "panel": "b",
+            "passed": true,
+            "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+            "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+          },
+          {
+            "figure": "fields_Re500",
+            "panel": "c",
+            "passed": true,
+            "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+            "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+          },
+          {
+            "figure": "fields_Re500",
+            "panel": "d",
+            "passed": true,
+            "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+            "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "a",
+            "passed": true,
+            "observations": "All u,v,p fields reviewed. All colourbar labels inside page after correction; symlog thresholds explicit; all10000 points retained.",
+            "pdf_sha256": "be2fdc606e6ac9c8584937c6cc560f866feac3802392e07945795b611dbc73d9"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "b",
+            "passed": true,
+            "observations": "All u,v,p fields reviewed. All colourbar labels inside page after correction; symlog thresholds explicit; all10000 points retained.",
+            "pdf_sha256": "be2fdc606e6ac9c8584937c6cc560f866feac3802392e07945795b611dbc73d9"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "c",
+            "passed": true,
+            "observations": "All u,v,p fields reviewed. All colourbar labels inside page after correction; symlog thresholds explicit; all10000 points retained.",
+            "pdf_sha256": "be2fdc606e6ac9c8584937c6cc560f866feac3802392e07945795b611dbc73d9"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "a",
+            "passed": true,
+            "observations": "Raw network wall values retained; multi-Re curve follows interior reference substantially better than legacy but boundary deviations remain visible. Shared axes include all values.",
+            "pdf_sha256": "7c579b7ce4054cc27a16e2b324ab780fb083695985539436e799326652c6c953"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "b",
+            "passed": true,
+            "observations": "Raw network wall values retained; multi-Re curve follows interior reference substantially better than legacy but boundary deviations remain visible. Shared axes include all values.",
+            "pdf_sha256": "7c579b7ce4054cc27a16e2b324ab780fb083695985539436e799326652c6c953"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "a",
+            "passed": true,
+            "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+            "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "b",
+            "passed": true,
+            "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+            "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "c",
+            "passed": true,
+            "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+            "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "d",
+            "passed": true,
+            "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+            "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "a",
+            "passed": true,
+            "observations": "Both signed residual fields share scale; two-cell excluded halo visible in grey; network residual remains larger/more irregular; footer separated from x label.",
+            "pdf_sha256": "ded2042d03ad4a92aae3f9043d8289e2d4a9278fe85cf582d39ce96c501ce788"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "b",
+            "passed": true,
+            "observations": "Both signed residual fields share scale; two-cell excluded halo visible in grey; network residual remains larger/more irregular; footer separated from x label.",
+            "pdf_sha256": "ded2042d03ad4a92aae3f9043d8289e2d4a9278fe85cf582d39ce96c501ce788"
+          },
+          {
+            "figure": "training_validation_loss",
+            "panel": "a",
+            "passed": true,
+            "observations": "All1290 training epochs and actually recorded Re300 validation points shown; no smoothing or error bands. Validation-only epoch990 selected.",
+            "pdf_sha256": "c900d230303afc18a646d65c59f823ff3399234e27e352f3f5a7718c2f4a867b"
+          },
+          {
+            "figure": "training_validation_loss",
+            "panel": "b",
+            "passed": true,
+            "observations": "All1290 training epochs and actually recorded Re300 validation points shown; no smoothing or error bands. Validation-only epoch990 selected.",
+            "pdf_sha256": "c900d230303afc18a646d65c59f823ff3399234e27e352f3f5a7718c2f4a867b"
+          }
+        ],
+        "reviewed_at": 1795234823.3237844,
+        "claim_scope": "Pilot500 extrapolation beyond training100..400; errors and boundary/mass-conservation limitations retained. No benchmark-based model tuning."
+      }
+    },
+    {
+      "requirement": "pilot review bound to every current PDF panel",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/qa/manual_review.json"
+    },
+    {
+      "requirement": "pilot figure source snapshot integrity",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/source_data/manifest.json"
+    },
+    {
+      "requirement": "pilot/fields_Re500 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/fields_Re500.pdf"
+    },
+    {
+      "requirement": "pilot/absolute_errors final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/absolute_errors.pdf"
+    },
+    {
+      "requirement": "pilot/centreline_comparison final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/centreline_comparison.pdf"
+    },
+    {
+      "requirement": "pilot/circulation_Re500 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/circulation_Re500.pdf"
+    },
+    {
+      "requirement": "pilot/continuity_residuals final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/continuity_residuals.pdf"
+    },
+    {
+      "requirement": "pilot/training_validation_loss final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/pilot/training_validation_loss.pdf"
+    },
+    {
+      "requirement": "full benchmark/evaluation with no omitted cases",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/comparison/full_verification.json"
+    },
+    {
+      "requirement": "full interpolation/extrapolation classification",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/comparison/full_metrics.csv"
+    },
+    {
+      "requirement": "full separately exported interpolation results",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/interpolation/full_metrics.csv"
+    },
+    {
+      "requirement": "full separately exported extrapolation results",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/extrapolation/full_metrics.csv"
+    },
+    {
+      "requirement": "full per-condition group summaries",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/comparison/full_group_summary.csv"
+    },
+    {
+      "requirement": "full train-only scalers and validation-only selection",
+      "passed": true,
+      "evidence": [
+        {
+          "run": "full_two",
+          "normalization_train_only_verified": true,
+          "selected_epoch_is_validation_minimum": true,
+          "Re100_1000_max_prediction_difference": 0.2422669678926468
+        },
+        {
+          "run": "full_four",
+          "normalization_train_only_verified": true,
+          "selected_epoch_is_validation_minimum": true,
+          "Re100_1000_max_prediction_difference": 0.18060258030891418
+        },
+        {
+          "run": "full_six",
+          "normalization_train_only_verified": true,
+          "selected_epoch_is_validation_minimum": true,
+          "Re100_1000_max_prediction_difference": 0.18157459795475006
+        }
+      ]
+    },
+    {
+      "requirement": "full complete requested figure groups",
+      "passed": true,
+      "evidence": [
+        {
+          "figure": "fields_Re500",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 137.16
+        },
+        {
+          "figure": "fields_Re700",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 137.16
+        },
+        {
+          "figure": "fields_Re1200",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 137.16
+        },
+        {
+          "figure": "absolute_errors",
+          "panels": 9,
+          "width_mm": 182.88,
+          "height_mm": 180.33999999999997
+        },
+        {
+          "figure": "centreline_comparison",
+          "panels": 6,
+          "width_mm": 182.88,
+          "height_mm": 129.54
+        },
+        {
+          "figure": "circulation_Re500",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 142.23999999999998
+        },
+        {
+          "figure": "circulation_Re700",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 142.23999999999998
+        },
+        {
+          "figure": "circulation_Re1200",
+          "panels": 4,
+          "width_mm": 182.88,
+          "height_mm": 142.23999999999998
+        },
+        {
+          "figure": "continuity_residuals",
+          "panels": 6,
+          "width_mm": 182.88,
+          "height_mm": 137.16
+        },
+        {
+          "figure": "training_validation_loss",
+          "panels": 2,
+          "width_mm": 182.88,
+          "height_mm": 86.36
+        },
+        {
+          "figure": "interpolation_extrapolation_errors",
+          "panels": 3,
+          "width_mm": 182.88,
+          "height_mm": 88.89999999999999
+        },
+        {
+          "figure": "training_condition_count",
+          "panels": 2,
+          "width_mm": 182.88,
+          "height_mm": 86.36
+        },
+        {
+          "figure": "Re100_single_multi_comparison",
+          "panels": 6,
+          "width_mm": 182.88,
+          "height_mm": 127.0
+        }
+      ]
+    },
+    {
+      "requirement": "full final source/PDF audits",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/qa/audit_summary.json"
+    },
+    {
+      "requirement": "full all panels manually reviewed",
+      "passed": true,
+      "evidence": {
+        "passed": true,
+        "panels_reviewed": 58,
+        "reviews": [
+          {
+            "figure": "fields_Re500",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD speed: entire cavity, lid and low-speed vortex core readable on a shared row scale.",
+            "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+          },
+          {
+            "figure": "fields_Re500",
+            "panel": "b",
+            "passed": true,
+            "observations": "Six-condition prediction: main speed pattern reproduced; small near-wall differences retained.",
+            "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+          },
+          {
+            "figure": "fields_Re500",
+            "panel": "c",
+            "passed": true,
+            "observations": "CFD zero-mean pressure: corner extrema retained; linear full-range scale gives low bulk contrast.",
+            "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+          },
+          {
+            "figure": "fields_Re500",
+            "panel": "d",
+            "passed": true,
+            "observations": "Predicted zero-mean pressure: same scale as CFD; absolute-error figure reveals bulk differences.",
+            "pdf_sha256": "bf8011d6bd8a8ba9f42447f288b79363638d9733e7fbf409801be2dd10601339"
+          },
+          {
+            "figure": "fields_Re700",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD speed: entire cavity, lid and low-speed vortex core readable on a shared row scale.",
+            "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+          },
+          {
+            "figure": "fields_Re700",
+            "panel": "b",
+            "passed": true,
+            "observations": "Six-condition prediction: main speed pattern reproduced; small near-wall differences retained.",
+            "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+          },
+          {
+            "figure": "fields_Re700",
+            "panel": "c",
+            "passed": true,
+            "observations": "CFD zero-mean pressure: corner extrema retained; linear full-range scale gives low bulk contrast.",
+            "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+          },
+          {
+            "figure": "fields_Re700",
+            "panel": "d",
+            "passed": true,
+            "observations": "Predicted zero-mean pressure: same scale as CFD; absolute-error figure reveals bulk differences.",
+            "pdf_sha256": "869e4a6a92748128e8742eec4a7dd6b8baf5bdd38aa4eee8b632e9a716001c94"
+          },
+          {
+            "figure": "fields_Re1200",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD speed: entire cavity, lid and low-speed vortex core readable on a shared row scale.",
+            "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+          },
+          {
+            "figure": "fields_Re1200",
+            "panel": "b",
+            "passed": true,
+            "observations": "Six-condition prediction: main speed pattern reproduced; small near-wall differences retained.",
+            "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+          },
+          {
+            "figure": "fields_Re1200",
+            "panel": "c",
+            "passed": true,
+            "observations": "CFD zero-mean pressure: corner extrema retained; linear full-range scale gives low bulk contrast.",
+            "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+          },
+          {
+            "figure": "fields_Re1200",
+            "panel": "d",
+            "passed": true,
+            "observations": "Predicted zero-mean pressure: same scale as CFD; absolute-error figure reveals bulk differences.",
+            "pdf_sha256": "74763ffdbbcf70d7e6659fba43c3c0de0c0d5ea0106d956bf61c07f833b6bc6c"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "a",
+            "passed": true,
+            "observations": "u Re500: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "b",
+            "passed": true,
+            "observations": "u Re700: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "c",
+            "passed": true,
+            "observations": "u Re1200: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "d",
+            "passed": true,
+            "observations": "v Re500: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "e",
+            "passed": true,
+            "observations": "v Re700: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "f",
+            "passed": true,
+            "observations": "v Re1200: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "g",
+            "passed": true,
+            "observations": "p Re500: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "h",
+            "passed": true,
+            "observations": "p Re700: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "absolute_errors",
+            "panel": "i",
+            "passed": true,
+            "observations": "p Re1200: all10000 common points retained; component-wide common symlog scale and near-wall errors visible.",
+            "pdf_sha256": "da01fa0c3e2b41e23fb838871de77f7fc9e267269be4cad18451e84a16abadaa"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "a",
+            "passed": true,
+            "observations": "Vertical u(y) Re500: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+            "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "b",
+            "passed": true,
+            "observations": "Vertical u(y) Re700: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+            "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "c",
+            "passed": true,
+            "observations": "Vertical u(y) Re1200: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+            "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "d",
+            "passed": true,
+            "observations": "Horizontal v(x) Re500: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+            "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "e",
+            "passed": true,
+            "observations": "Horizontal v(x) Re700: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+            "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+          },
+          {
+            "figure": "centreline_comparison",
+            "panel": "f",
+            "passed": true,
+            "observations": "Horizontal v(x) Re1200: CFD and six-condition curves nearly overlap in the interior; legacy curve differs; raw wall values retained and axes include every value.",
+            "pdf_sha256": "639608b8faf3baa13cc3b888e7648c88421bb72d3b43ec6470ec3f59bf949aff"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD streamlines: clockwise primary vortex and bottom-corner recirculation readable.",
+            "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "b",
+            "passed": true,
+            "observations": "DNN streamlines: primary vortex captured; corner shape and local trajectory differences remain visible.",
+            "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "c",
+            "passed": true,
+            "observations": "CFD signed vorticity: clockwise core and opposite-signed near-wall layers have readable symmetric scale.",
+            "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+          },
+          {
+            "figure": "circulation_Re500",
+            "panel": "d",
+            "passed": true,
+            "observations": "DNN signed vorticity: principal pattern captured, finite-difference texture retained without smoothing.",
+            "pdf_sha256": "4aa08b5ecf9e234352ee126ea2faeab50b9b4688a80313d1ebb04f1101255b42"
+          },
+          {
+            "figure": "circulation_Re700",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD streamlines: clockwise primary vortex and bottom-corner recirculation readable.",
+            "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+          },
+          {
+            "figure": "circulation_Re700",
+            "panel": "b",
+            "passed": true,
+            "observations": "DNN streamlines: primary vortex captured; corner shape and local trajectory differences remain visible.",
+            "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+          },
+          {
+            "figure": "circulation_Re700",
+            "panel": "c",
+            "passed": true,
+            "observations": "CFD signed vorticity: clockwise core and opposite-signed near-wall layers have readable symmetric scale.",
+            "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+          },
+          {
+            "figure": "circulation_Re700",
+            "panel": "d",
+            "passed": true,
+            "observations": "DNN signed vorticity: principal pattern captured, finite-difference texture retained without smoothing.",
+            "pdf_sha256": "4e7e6df3e7476191f4cecfbfab955a0cdfd45d4a86360e46e9850a544112ec8b"
+          },
+          {
+            "figure": "circulation_Re1200",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD streamlines: clockwise primary vortex and bottom-corner recirculation readable.",
+            "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+          },
+          {
+            "figure": "circulation_Re1200",
+            "panel": "b",
+            "passed": true,
+            "observations": "DNN streamlines: primary vortex captured; corner shape and local trajectory differences remain visible.",
+            "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+          },
+          {
+            "figure": "circulation_Re1200",
+            "panel": "c",
+            "passed": true,
+            "observations": "CFD signed vorticity: clockwise core and opposite-signed near-wall layers have readable symmetric scale.",
+            "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+          },
+          {
+            "figure": "circulation_Re1200",
+            "panel": "d",
+            "passed": true,
+            "observations": "DNN signed vorticity: principal pattern captured, finite-difference texture retained without smoothing.",
+            "pdf_sha256": "9d12a2baab2a1c1f5a045cddb9e02ded7829551a9294ea3a3d3c07e23d8a58ba"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD Re500: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+            "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "b",
+            "passed": true,
+            "observations": "CFD Re700: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+            "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "c",
+            "passed": true,
+            "observations": "CFD Re1200: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+            "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "d",
+            "passed": true,
+            "observations": "DNN Re500: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+            "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "e",
+            "passed": true,
+            "observations": "DNN Re700: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+            "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+          },
+          {
+            "figure": "continuity_residuals",
+            "panel": "f",
+            "passed": true,
+            "observations": "DNN Re1200: signed common scale readable with full colourbar label; fixed two-cell halo grey; residual texture retained.",
+            "pdf_sha256": "49c210dd6471fd0aa0983e81bb36c947319422adf0ba33a614418054562823f8"
+          },
+          {
+            "figure": "training_validation_loss",
+            "panel": "a",
+            "passed": true,
+            "observations": "Every recorded training epoch shown for all three models; actual stopping lengths differ and loss is not smoothed.",
+            "pdf_sha256": "0bbc6d375ede771b902e25aa637081002d436af1bf1093c74057e681bc3dfd9e"
+          },
+          {
+            "figure": "training_validation_loss",
+            "panel": "b",
+            "passed": true,
+            "observations": "Whole-Re300 validation shown only at recorded evaluations; two-condition validation rises, while its best early checkpoint is retained. Footer warns that model-specific standardised losses are not directly comparable.",
+            "pdf_sha256": "0bbc6d375ede771b902e25aa637081002d436af1bf1093c74057e681bc3dfd9e"
+          },
+          {
+            "figure": "interpolation_extrapolation_errors",
+            "panel": "a",
+            "passed": true,
+            "observations": "u: all four models and three Re bars retained, including large legacy errors; abbreviated interpolation/extrapolation labels expanded in footer and no longer overlap.",
+            "pdf_sha256": "a846e1141244812cab181e66ef012bfd7696346bf1d9ca85061a66fa3f278c51"
+          },
+          {
+            "figure": "interpolation_extrapolation_errors",
+            "panel": "b",
+            "passed": true,
+            "observations": "v: all four models and three Re bars retained, including large legacy errors; abbreviated interpolation/extrapolation labels expanded in footer and no longer overlap.",
+            "pdf_sha256": "a846e1141244812cab181e66ef012bfd7696346bf1d9ca85061a66fa3f278c51"
+          },
+          {
+            "figure": "interpolation_extrapolation_errors",
+            "panel": "c",
+            "passed": true,
+            "observations": "p: all four models and three Re bars retained, including large legacy errors; abbreviated interpolation/extrapolation labels expanded in footer and no longer overlap.",
+            "pdf_sha256": "a846e1141244812cab181e66ef012bfd7696346bf1d9ca85061a66fa3f278c51"
+          },
+          {
+            "figure": "training_condition_count",
+            "panel": "a",
+            "passed": true,
+            "observations": "Velocity errors at actual2/4/6-condition experiments decrease for these three test cases; line styles distinguish Re, no invented intervals or fitted order.",
+            "pdf_sha256": "ef9de7cbbc4666fe57fccadc0c6ae1bb706d756b2b93336c14822dcd8fdf68d7"
+          },
+          {
+            "figure": "training_condition_count",
+            "panel": "b",
+            "passed": true,
+            "observations": "Pressure errors shown on a common percentage axis; single-seed coverage and update-count limitations are documented.",
+            "pdf_sha256": "ef9de7cbbc4666fe57fccadc0c6ae1bb706d756b2b93336c14822dcd8fdf68d7"
+          },
+          {
+            "figure": "Re100_single_multi_comparison",
+            "panel": "a",
+            "passed": true,
+            "observations": "CFD speed: full Re100 reference visible on shared speed scale.",
+            "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+          },
+          {
+            "figure": "Re100_single_multi_comparison",
+            "panel": "b",
+            "passed": true,
+            "observations": "Original Re100 DNN speed: historical baseline and its local differences retained; two-line title clear of panel label.",
+            "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+          },
+          {
+            "figure": "Re100_single_multi_comparison",
+            "panel": "c",
+            "passed": true,
+            "observations": "Six-condition DNN speed: trained-condition comparison visible with matched scale.",
+            "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+          },
+          {
+            "figure": "Re100_single_multi_comparison",
+            "panel": "d",
+            "passed": true,
+            "observations": "CFD pressure: full corner range retained, bulk contrast limited by extrema.",
+            "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+          },
+          {
+            "figure": "Re100_single_multi_comparison",
+            "panel": "e",
+            "passed": true,
+            "observations": "Original pressure: two-line title now clear of panel e; zero-mean historical prediction retained.",
+            "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+          },
+          {
+            "figure": "Re100_single_multi_comparison",
+            "panel": "f",
+            "passed": true,
+            "observations": "Six-condition pressure: same pressure scale as other columns; no field clipping.",
+            "pdf_sha256": "e1628952aba55fefc5266d95b068734ecb45e8f602e055e508ad7b7507da9dd6"
+          }
+        ],
+        "reviewed_at": 1795251623.4692535,
+        "claim_scope": "Six-condition model physical benchmark; final500/700 interpolation and1200 extrapolation. One seed; derivative and wall deviations retained; no model tuning after benchmark."
+      }
+    },
+    {
+      "requirement": "full review bound to every current PDF panel",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/qa/manual_review.json"
+    },
+    {
+      "requirement": "full figure source snapshot integrity",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/source_data/manifest.json"
+    },
+    {
+      "requirement": "full/fields_Re500 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/fields_Re500.pdf"
+    },
+    {
+      "requirement": "full/fields_Re700 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/fields_Re700.pdf"
+    },
+    {
+      "requirement": "full/fields_Re1200 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/fields_Re1200.pdf"
+    },
+    {
+      "requirement": "full/absolute_errors final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/absolute_errors.pdf"
+    },
+    {
+      "requirement": "full/centreline_comparison final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/centreline_comparison.pdf"
+    },
+    {
+      "requirement": "full/circulation_Re500 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/circulation_Re500.pdf"
+    },
+    {
+      "requirement": "full/circulation_Re700 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/circulation_Re700.pdf"
+    },
+    {
+      "requirement": "full/circulation_Re1200 final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/circulation_Re1200.pdf"
+    },
+    {
+      "requirement": "full/continuity_residuals final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/continuity_residuals.pdf"
+    },
+    {
+      "requirement": "full/training_validation_loss final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/training_validation_loss.pdf"
+    },
+    {
+      "requirement": "full/interpolation_extrapolation_errors final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/interpolation_extrapolation_errors.pdf"
+    },
+    {
+      "requirement": "full/training_condition_count final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/training_condition_count.pdf"
+    },
+    {
+      "requirement": "full/Re100_single_multi_comparison final formats and alignment",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/figures/full/Re100_single_multi_comparison.pdf"
+    },
+    {
+      "requirement": "pilot_three exact declared training conditions",
+      "passed": true,
+      "evidence": {
+        "expected": [
+          100,
+          200,
+          400
+        ],
+        "observed": [
+          100,
+          200,
+          400
+        ]
+      }
+    },
+    {
+      "requirement": "pilot_three actual ROCm training and preserved selected weights",
+      "passed": true,
+      "evidence": {
+        "state": "selected",
+        "run": "pilot_three",
+        "config_sha256": "c8ae96affa30a568b349efa781bb0120da02b362f5b2dd127c1b117c2d7811a8",
+        "model_sha256": "ae8a1b4dff2fa12a78511d46bd124b8778eeeac65bf181855f40205628e59abb",
+        "train_Re": [
+          100,
+          200,
+          400
+        ],
+        "validation_Re": [
+          300
+        ],
+        "best_epoch": 990,
+        "best_validation_loss": 0.0026966931764036417,
+        "epochs_finished": 1290,
+        "device": "AMD Radeon(TM) 880M Graphics",
+        "hip": "7.2.53211-e1a6bc5663",
+        "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+        "seed": 20261121,
+        "elapsed_seconds": 150.59261870384216,
+        "peak_gpu_allocated": 129903104,
+        "selected_without_benchmark": true
+      }
+    },
+    {
+      "requirement": "full_two exact declared training conditions",
+      "passed": true,
+      "evidence": {
+        "expected": [
+          100,
+          1000
+        ],
+        "observed": [
+          100,
+          1000
+        ]
+      }
+    },
+    {
+      "requirement": "full_two actual ROCm training and preserved selected weights",
+      "passed": true,
+      "evidence": {
+        "state": "selected",
+        "run": "full_two",
+        "config_sha256": "e06b7486df35b9236afec9941797059118eef4c6f5731241c830878b0667bcf0",
+        "model_sha256": "ac70215b1c053bf1f971d74c66580679e5e8f2605df3653c1caa005810dcd695",
+        "train_Re": [
+          100,
+          1000
+        ],
+        "validation_Re": [
+          300
+        ],
+        "best_epoch": 15,
+        "best_validation_loss": 0.16192376613616943,
+        "epochs_finished": 315,
+        "device": "AMD Radeon(TM) 880M Graphics",
+        "hip": "7.2.53211-e1a6bc5663",
+        "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+        "seed": 20261121,
+        "elapsed_seconds": 12.678807735443115,
+        "peak_gpu_allocated": 129582592,
+        "selected_without_benchmark": true
+      }
+    },
+    {
+      "requirement": "full_four exact declared training conditions",
+      "passed": true,
+      "evidence": {
+        "expected": [
+          100,
+          400,
+          800,
+          1000
+        ],
+        "observed": [
+          100,
+          400,
+          800,
+          1000
+        ]
+      }
+    },
+    {
+      "requirement": "full_four actual ROCm training and preserved selected weights",
+      "passed": true,
+      "evidence": {
+        "state": "selected",
+        "run": "full_four",
+        "config_sha256": "36bc2a045dbe267cd6db1a43a066d6a8c9566ad7406b9f83cf7cf45558d36f7d",
+        "model_sha256": "f66027c570374816ad37a95a5863986cb11deb72a5fe15c90fa4e04862359954",
+        "train_Re": [
+          100,
+          400,
+          800,
+          1000
+        ],
+        "validation_Re": [
+          300
+        ],
+        "best_epoch": 455,
+        "best_validation_loss": 0.005664207506924868,
+        "epochs_finished": 755,
+        "device": "AMD Radeon(TM) 880M Graphics",
+        "hip": "7.2.53211-e1a6bc5663",
+        "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+        "seed": 20261121,
+        "elapsed_seconds": 64.81127309799194,
+        "peak_gpu_allocated": 130222592,
+        "selected_without_benchmark": true
+      }
+    },
+    {
+      "requirement": "full_six exact declared training conditions",
+      "passed": true,
+      "evidence": {
+        "expected": [
+          100,
+          200,
+          400,
+          600,
+          800,
+          1000
+        ],
+        "observed": [
+          100,
+          200,
+          400,
+          600,
+          800,
+          1000
+        ]
+      }
+    },
+    {
+      "requirement": "full_six actual ROCm training and preserved selected weights",
+      "passed": true,
+      "evidence": {
+        "state": "selected",
+        "run": "full_six",
+        "config_sha256": "0f8b683e7f7e1e8a0ecc2be4857bdf83bb6c9c4082c37542f0fd7512fe06dd5e",
+        "model_sha256": "b4546f39f2c46ac53b17a9628504e475e55ff4c0b5e4bb8839b5910e16c80d07",
+        "train_Re": [
+          100,
+          200,
+          400,
+          600,
+          800,
+          1000
+        ],
+        "validation_Re": [
+          300
+        ],
+        "best_epoch": 1360,
+        "best_validation_loss": 0.0007100359071046114,
+        "epochs_finished": 1660,
+        "device": "AMD Radeon(TM) 880M Graphics",
+        "hip": "7.2.53211-e1a6bc5663",
+        "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+        "seed": 20261121,
+        "elapsed_seconds": 204.6677861213684,
+        "peak_gpu_allocated": 130863104,
+        "selected_without_benchmark": true
+      }
+    },
+    {
+      "requirement": "GPU optimizer and RNG recovery verified",
+      "passed": true,
+      "evidence": {
+        "passed": true,
+        "device": "AMD Radeon(TM) 880M Graphics",
+        "torch": "2.9.1+rocm7.2.1.gitff65f5bc",
+        "hip": "7.2.53211-e1a6bc5663",
+        "checkpoint_weights_only_cpu_load": true,
+        "optimizer_device_migration": true,
+        "gpu_shuffle_sequence_restored": true,
+        "max_parameter_difference_continuous_vs_resumed": 0.0,
+        "data": "First512 actual training samples from Re100; functional test only, not a new scientific model or held-out evaluation."
+      }
+    },
+    {
+      "requirement": "All preexisting AutoLab sources/results unchanged",
+      "passed": true,
+      "evidence": {
+        "files": 123
+      }
+    },
+    {
+      "requirement": "Original947 files unchanged",
+      "passed": true,
+      "evidence": {
+        "checked": 947,
+        "changed_or_missing": [],
+        "passed": true
+      }
+    },
+    {
+      "requirement": "Research report with measured results",
+      "passed": true,
+      "evidence": "/home/han123/CFD_AI/results/multi_re/stage2_20261121/\u9636\u6bb5\u7814\u7a76\u62a5\u544a.md"
+    }
+  ]
+}

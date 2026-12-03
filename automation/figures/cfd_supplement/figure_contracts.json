@@ -1,0 +1,32 @@
+{
+  "backend": "Python matplotlib",
+  "export_width_mm": 182.88,
+  "statistics": "Single deterministic simulation per configuration; differences not statistical sampling uncertainty.",
+  "fig02": {
+    "claim": "Where do the measured Re100 adjacent-grid velocity differences concentrate?",
+    "panels": [
+      "50->100",
+      "100->200"
+    ],
+    "transformation": "Fine interpolated to coarse centres; magnitude of vector coarse-minus-fine difference; common positive logarithmic display with linear threshold 1e-4 and zero retained; no clipping or extrapolation.",
+    "archetype": "quantitative grid"
+  },
+  "fig03": {
+    "claim": "What are the measured adjacent-grid velocity L2 differences across Re?",
+    "panels": [
+      "four available pairs"
+    ],
+    "transformation": "bar values from archived metrics, no fitted convergence order, no invented uncertainty",
+    "archetype": "quantitative grid"
+  },
+  "fig08": {
+    "claim": "How do signed reconstructed streamfunction contours and extrema change with Re?",
+    "panels": [
+      "Re100 N200",
+      "Re400 N200",
+      "Re1000 N300"
+    ],
+    "transformation": "common signed contour levels, positive dashed orange, negative solid black, extrema candidates only",
+    "archetype": "quantitative grid"
+  }
+}

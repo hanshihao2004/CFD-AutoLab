@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "panels_reviewed": 17,
+  "reviews": [
+    {
+      "figure": "fields_Re500",
+      "panel": "a",
+      "passed": true,
+      "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+      "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+    },
+    {
+      "figure": "fields_Re500",
+      "panel": "b",
+      "passed": true,
+      "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+      "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+    },
+    {
+      "figure": "fields_Re500",
+      "panel": "c",
+      "passed": true,
+      "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+      "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+    },
+    {
+      "figure": "fields_Re500",
+      "panel": "d",
+      "passed": true,
+      "observations": "Both rows and columns readable; common speed/pressure scales retained; pressure colour range includes lid-corner extrema with low bulk contrast, not clipped.",
+      "pdf_sha256": "9f9d753bff3d24763052102d16f8b4393e9ce658c55d2c078366bfd74cef34c9"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "a",
+      "passed": true,
+      "observations": "All u,v,p fields reviewed. All colourbar labels inside page after correction; symlog thresholds explicit; all10000 points retained.",
+      "pdf_sha256": "be2fdc606e6ac9c8584937c6cc560f866feac3802392e07945795b611dbc73d9"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "b",
+      "passed": true,
+      "observations": "All u,v,p fields reviewed. All colourbar labels inside page after correction; symlog thresholds explicit; all10000 points retained.",
+      "pdf_sha256": "be2fdc606e6ac9c8584937c6cc560f866feac3802392e07945795b611dbc73d9"
+    },
+    {
+      "figure": "absolute_errors",
+      "panel": "c",
+      "passed": true,
+      "observations": "All u,v,p fields reviewed. All colourbar labels inside page after correction; symlog thresholds explicit; all10000 points retained.",
+      "pdf_sha256": "be2fdc606e6ac9c8584937c6cc560f866feac3802392e07945795b611dbc73d9"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "a",
+      "passed": true,
+      "observations": "Raw network wall values retained; multi-Re curve follows interior reference substantially better than legacy but boundary deviations remain visible. Shared axes include all values.",
+      "pdf_sha256": "7c579b7ce4054cc27a16e2b324ab780fb083695985539436e799326652c6c953"
+    },
+    {
+      "figure": "centreline_comparison",
+      "panel": "b",
+      "passed": true,
+      "observations": "Raw network wall values retained; multi-Re curve follows interior reference substantially better than legacy but boundary deviations remain visible. Shared axes include all values.",
+      "pdf_sha256": "7c579b7ce4054cc27a16e2b324ab780fb083695985539436e799326652c6c953"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "a",
+      "passed": true,
+      "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+      "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "b",
+      "passed": true,
+      "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+      "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "c",
+      "passed": true,
+      "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+      "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+    },
+    {
+      "figure": "circulation_Re500",
+      "panel": "d",
+      "passed": true,
+      "observations": "Both streamline and signed-vorticity rows reviewed; major circulation captured, derivative texture and corner/boundary differences remain visible.",
+      "pdf_sha256": "cb2c473745b71ffa6e8b8fa923b5317bb9feabe6d8b01985e0f8d958c15773a3"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "a",
+      "passed": true,
+      "observations": "Both signed residual fields share scale; two-cell excluded halo visible in grey; network residual remains larger/more irregular; footer separated from x label.",
+      "pdf_sha256": "ded2042d03ad4a92aae3f9043d8289e2d4a9278fe85cf582d39ce96c501ce788"
+    },
+    {
+      "figure": "continuity_residuals",
+      "panel": "b",
+      "passed": true,
+      "observations": "Both signed residual fields share scale; two-cell excluded halo visible in grey; network residual remains larger/more irregular; footer separated from x label.",
+      "pdf_sha256": "ded2042d03ad4a92aae3f9043d8289e2d4a9278fe85cf582d39ce96c501ce788"
+    },
+    {
+      "figure": "training_validation_loss",
+      "panel": "a",
+      "passed": true,
+      "observations": "All1290 training epochs and actually recorded Re300 validation points shown; no smoothing or error bands. Validation-only epoch990 selected.",
+      "pdf_sha256": "c900d230303afc18a646d65c59f823ff3399234e27e352f3f5a7718c2f4a867b"
+    },
+    {
+      "figure": "training_validation_loss",
+      "panel": "b",
+      "passed": true,
+      "observations": "All1290 training epochs and actually recorded Re300 validation points shown; no smoothing or error bands. Validation-only epoch990 selected.",
+      "pdf_sha256": "c900d230303afc18a646d65c59f823ff3399234e27e352f3f5a7718c2f4a867b"
+    }
+  ],
+  "reviewed_at": 1795234823.3237844,
+  "claim_scope": "Pilot500 extrapolation beyond training100..400; errors and boundary/mass-conservation limitations retained. No benchmark-based model tuning."
+}

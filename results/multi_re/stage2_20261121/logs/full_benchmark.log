@@ -1,0 +1,16 @@
+full full_two Re=100: velocity L2=0.2502
+full full_four Re=100: velocity L2=0.06677
+full full_six Re=100: velocity L2=0.01557
+full legacy_Re100 Re=100: velocity L2=0.05294
+full full_two Re=500: velocity L2=0.3206
+full full_four Re=500: velocity L2=0.1119
+full full_six Re=500: velocity L2=0.01844
+full legacy_Re100 Re=500: velocity L2=0.4575
+full full_two Re=700: velocity L2=0.305
+full full_four Re=700: velocity L2=0.09525
+full full_six Re=700: velocity L2=0.01822
+full legacy_Re100 Re=700: velocity L2=0.5245
+full full_two Re=1200: velocity L2=0.312
+full full_four Re=1200: velocity L2=0.1138
+full full_six Re=1200: velocity L2=0.03388
+full legacy_Re100 Re=1200: velocity L2=0.6041

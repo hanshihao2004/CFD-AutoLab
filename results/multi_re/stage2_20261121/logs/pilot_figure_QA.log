@@ -1,0 +1,54 @@
+[
+  {
+    "audit": "source",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re500.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "fields_Re500.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "absolute_errors.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "absolute_errors.collision",
+    "exit_code": 1
+  },
+  {
+    "audit": "centreline_comparison.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "centreline_comparison.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re500.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "circulation_Re500.collision",
+    "exit_code": 0
+  },
+  {
+    "audit": "continuity_residuals.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "continuity_residuals.collision",
+    "exit_code": 1
+  },
+  {
+    "audit": "training_validation_loss.text",
+    "exit_code": 0
+  },
+  {
+    "audit": "training_validation_loss.collision",
+    "exit_code": 0
+  }
+]

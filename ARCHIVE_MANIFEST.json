@@ -1,0 +1,124 @@
+{
+  "prepared_at": 1796281872.4604652,
+  "repository": "hanshihao2004/CFD-AutoLab",
+  "visibility": "private",
+  "bundles": [
+    {
+      "archive": "cfd-ai-snapshot.tar.gz",
+      "sha256": "d3b576a79de9ec9acb5db218174d0c139b8c79d45141571206fce0a5eace2813",
+      "files": 11160,
+      "source_bytes": 5646012557,
+      "parts": [
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part001",
+          "bytes": 134217728,
+          "sha256": "a3fc8ab97cb60c1d904ca86604a3448e1cc532fb4b4a343f077f8b1cbc366d91"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part002",
+          "bytes": 134217728,
+          "sha256": "d588e7e61e2426b05d3e5089345cc2884f71a44ea4ddae7eb1d61ff38af0dede"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part003",
+          "bytes": 134217728,
+          "sha256": "d82b2f5dd7868833ae1da4a4869927e848ac4cc77f45b65c1bf8aa8965bc2d5c"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part004",
+          "bytes": 134217728,
+          "sha256": "bfd62225890c1c2f0260a14f5fc4b4bbf66121526441731955f3dc4c7d94bb4e"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part005",
+          "bytes": 134217728,
+          "sha256": "9fc2590de634ad5dfe4b3cd765dea582fb35ad478a66d157d189edf2eee4975c"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part006",
+          "bytes": 134217728,
+          "sha256": "6de49ca3250278377a3ef3090c7fed788b46e60c1944621db37b3aa5266c154c"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part007",
+          "bytes": 134217728,
+          "sha256": "dabfb96c41459b80f8a27268dd3d1316e5e130716285560acee41be12de6bcbb"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part008",
+          "bytes": 134217728,
+          "sha256": "0944595d5972fc53fe93110cadfc3b23cf7e32e2a5e31f5cc2cdef4dba453ca6"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part009",
+          "bytes": 134217728,
+          "sha256": "ea12584809b21c3ebf4bde1e535e5140c39a9640fface952b58438875ea7fdf3"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part010",
+          "bytes": 134217728,
+          "sha256": "eb25a5e0a540aeeafd4d0b32db5a007545c86d775ac09c10d910b9d45c81721f"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part011",
+          "bytes": 134217728,
+          "sha256": "6d357306d78b2d313038b198bc686a2604fd1dbb0a791d706c4b11ccdf88c585"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part012",
+          "bytes": 134217728,
+          "sha256": "c8f1ef833d610bee3d2c2f372503dd08075995f840801b4048435e331d7ca5ea"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part013",
+          "bytes": 134217728,
+          "sha256": "c630860efd73f571abadcbd1def0ab8b8276c170b9d8afc74b7a45a6f833fc66"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part014",
+          "bytes": 134217728,
+          "sha256": "f4b265cd19ea5d7cf3978f022a64b33226c018a98f9205c70508dd4d4e0d1d93"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part015",
+          "bytes": 134217728,
+          "sha256": "fc9b7dc10db84ef25fd69b11d580b57c07dcc9f58c9382381310544e3253ea10"
+        },
+        {
+          "file": "cfd-ai-snapshot.tar.gz.part016",
+          "bytes": 124732848,
+          "sha256": "f837c547e404772489d76d64536ed56f22f42358fd2a587034df03b2d2a52ca3"
+        }
+      ]
+    },
+    {
+      "archive": "all-deliverables.tar.gz",
+      "sha256": "86bb1febb453df1565471ac2d56e7493b5f8a6035626e035fa3f1e8dba644cd6",
+      "files": 175,
+      "source_bytes": 457433733,
+      "parts": [
+        {
+          "file": "all-deliverables.tar.gz.part001",
+          "bytes": 134217728,
+          "sha256": "a68c682c533d4171d982f34159488ec6b26f2c477a9e3b1196f1696c35ebbe73"
+        },
+        {
+          "file": "all-deliverables.tar.gz.part002",
+          "bytes": 134217728,
+          "sha256": "d93c7973d8213587fe08a9788585716c91413b4a18701bc2be1a4873908b89e6"
+        },
+        {
+          "file": "all-deliverables.tar.gz.part003",
+          "bytes": 134217728,
+          "sha256": "c68b7619d516299ca2635a381bc88a58ca1dc3b58cc88cfd6f3934876edfd027"
+        },
+        {
+          "file": "all-deliverables.tar.gz.part004",
+          "bytes": 32945396,
+          "sha256": "134cbe5c325a9f385be7a527fe0c8a99ccf05dd434125325e96b40f1ddce541a"
+        }
+      ]
+    }
+  ],
+  "excluded": "Python environments, Git metadata, runtime lock files, caches and symbolic links; no original files changed"
+}

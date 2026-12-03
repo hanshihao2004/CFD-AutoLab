@@ -1,0 +1,16 @@
+{
+  "Re": 1200,
+  "role": "extrapolation",
+  "samples": 10000,
+  "native_mesh": 300,
+  "native_samples": 90000,
+  "source": "automation/runs/multi_re_extended_v1/Re1200_N300/exports/fullfield.csv",
+  "source_sha256": "917e2dac24c825924f3070959137527cd45a984f0be012bc8822b80154025985",
+  "pressure_native_mean_over_U2": -0.045858642656665484,
+  "pressure_interpolated_mean_removed": -2.45967478767426e-06,
+  "protocol_sha256": "3794880d73c2da5d6282bff7da8f5dcf315edc00199ba6b2e018c5fb8a25c3c9",
+  "npz_sha256": "0091d175c14e8d559374051a554a463dc9c1a1a1e291f9fede961d4c5850a75b",
+  "csv_sha256": "b67cdaeece41655806491b1d2413b37a0b1d54490f5620f21ef983f24d69145b",
+  "sampling": "All 100x100 common cell centres, bilinear interpolation without extrapolation",
+  "created_at": 1795251326.0537782
+}
